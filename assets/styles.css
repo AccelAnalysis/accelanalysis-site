@@ -543,18 +543,7 @@ input:focus-visible {
   max-width: 780px;
 }
 
-.kicker {
-  font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--slate);
-  margin-bottom: 18px;
-}
 
-.kicker-cobalt { color: #6E9BFF; }
-.kicker-light { color: var(--charcoal-muted); }
 
 .hero-stage h1 {
   color: var(--white);
@@ -736,12 +725,12 @@ input:focus-visible {
 .editorial-story:hover .story-media img { transform: scale(1.03); }
 
 .story-cat {
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  font-size: 0.86rem;
+  font-weight: 500;
+  letter-spacing: 0;
   color: var(--cobalt);
-  margin-bottom: 10px;
+  margin-top: 8px;
+  margin-bottom: 2px;
 }
 
 .editorial-story h3 {
@@ -1194,10 +1183,9 @@ input:focus-visible {
 }
 
 .catalog-status {
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  font-size: 0.88rem;
+  font-weight: 600;
+  letter-spacing: 0;
   color: var(--cobalt);
   padding-top: 6px;
 }

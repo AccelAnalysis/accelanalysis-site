@@ -47,7 +47,6 @@
   --aa-text-lead: clamp(1.05rem, 1.35vw, 1.25rem);
   --aa-text-body: 1rem;
   --aa-text-sm: 0.9rem;
-  --aa-text-kicker: 0.75rem;
 
   /* Layout, Spacing & Sharp Geometry */
   --aa-max-w: 1320px;
@@ -96,38 +95,6 @@
   max-width: var(--aa-max-w);
   margin: 0 auto;
   padding: 0 var(--aa-gutter);
-}
-
-.aa-kicker {
-  font-family: var(--aa-font-sans);
-  font-size: var(--aa-text-kicker);
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--aa-muted);
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-}
-
-.aa-kicker-accent {
-  color: var(--aa-accent);
-}
-
-.aa-kicker-accent::before {
-  content: "";
-  display: inline-block;
-  width: 24px;
-  height: 1.5px;
-  background: var(--aa-accent);
-}
-
-.aa-on-dark .aa-kicker-accent {
-  color: var(--aa-accent-on-dark);
-}
-
-.aa-on-dark .aa-kicker-accent::before {
-  background: var(--aa-accent-on-dark);
 }
 
 /* Sharp 0px Editorial Buttons */

@@ -299,9 +299,9 @@
   // 3-Slide Kinetic Hero Carousel (Home)
   const heroCarousel = document.getElementById("hero-carousel");
   const HERO_SLIDES = [
-    { kicker: "hero.s1.kicker", h1: "hero.s1.h1", sub: "hero.s1.sub", cta: "hero.s1.cta", ctaHref: "research/", ext: false },
-    { kicker: "hero.s2.kicker", h1: "hero.s2.h1", sub: "hero.s2.sub", cta: "hero.s2.cta", ctaHref: "https://cbi.accelanalysis.com/energy-insights/", ext: true },
-    { kicker: "hero.s3.kicker", h1: "hero.s3.h1", sub: "hero.s3.sub", cta: "hero.s3.cta", ctaHref: "capabilities/#ai-readiness", ext: false }
+    { h1: "hero.s1.h1", sub: "hero.s1.sub", cta: "hero.s1.cta", ctaHref: "research/", ext: false },
+    { h1: "hero.s2.h1", sub: "hero.s2.sub", cta: "hero.s2.cta", ctaHref: "https://cbi.accelanalysis.com/energy-insights/", ext: true },
+    { h1: "hero.s3.h1", sub: "hero.s3.sub", cta: "hero.s3.cta", ctaHref: "capabilities/#ai-readiness", ext: false }
   ];
   let slideIdx = 0;
   let slideTimer = null;
@@ -324,11 +324,9 @@
         tab.classList.add("is-active");
       }
     });
-    const kEl = document.getElementById("hero-kicker");
     const hEl = document.getElementById("hero-h1");
     const pEl = document.getElementById("hero-sub");
     const cEl = document.getElementById("hero-cta");
-    if (kEl) kEl.textContent = t(s.kicker);
     if (hEl) hEl.textContent = t(s.h1);
     if (pEl) pEl.textContent = t(s.sub);
     if (cEl) {

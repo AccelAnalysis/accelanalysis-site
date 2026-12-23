@@ -508,13 +508,12 @@ section[id] {
   margin-top: -1px;
 }
 
-.ws-plan-eyebrow {
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+.ws-plan-note {
+  margin-top: 8px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  letter-spacing: 0;
   color: var(--aa-accent);
-  min-height: 1.2em;
 }
 
 .ws-plan-name {
@@ -610,10 +609,9 @@ section[id] {
 .ws-detail-sub {
   margin-top: 10px;
   font-size: 0.9rem;
-  font-weight: 600;
+  font-weight: 500;
   color: var(--aa-accent);
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  letter-spacing: 0;
 }
 
 .ws-detail-copy {
