@@ -8,8 +8,9 @@
   function syncHeader() {
     if (!header) return;
     const scrolled = window.scrollY > 40;
+    const overHero = header.getAttribute("data-hero") !== "light";
     const menuOpen = mobileMenu && !mobileMenu.hidden;
-    header.classList.toggle("is-transparent", !scrolled && !menuOpen);
+    header.classList.toggle("is-transparent", overHero && !scrolled && !menuOpen);
   }
 
   window.addEventListener("scroll", syncHeader, { passive: true });

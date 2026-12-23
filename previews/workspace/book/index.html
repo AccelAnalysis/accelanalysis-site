@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en" data-brand="workspace">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seat Picker | Accel Workspace</title>
+  <meta name="description" content="Pick your seat on the Accel Workspace building floor plan.">
+  <meta name="theme-color" content="#070B14">
+  <link rel="icon" type="image/png" href="../../../assets/brand/accel-workspace-a.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../assets/accel-tokens.css">
+  <link rel="stylesheet" href="../workspace.css">
+</head>
+<body class="ws-inner">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header id="ws-header" class="ws-header ws-header-solid" role="banner" data-hero="light">
+    <div class="aa-container ws-header-inner">
+      <a class="ws-brand" href="../" aria-label="Accel Workspace Home">
+        <span class="ws-brand-mark-pad">
+          <img src="../../../assets/brand/accel-workspace-a.png" alt="" width="30" height="30" class="ws-brand-mark">
+        </span>
+        <span class="ws-brand-wordmark">Accel Workspace</span>
+      </a>
+
+      <nav class="ws-nav" aria-label="Primary">
+        <a href="../spaces/">Spaces</a><a href="../memberships/">Memberships</a><a href="../meetings/">Meeting Rooms</a><a href="../book/" aria-current="page">Seat Picker</a><a href="../location/">Location</a>
+      </nav>
+
+      <div class="ws-header-actions">
+        <a class="ws-parent-link" href="../../../">Accel Analysis &#8599;</a>
+        <a class="aa-btn aa-btn-solid-dark ws-header-cta" href="https://bookings.cloud.microsoft/book/HiCoworkingTour@NETORGFT15328873.onmicrosoft.com/?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer">Schedule a Tour</a>
+      </div>
+
+      <button id="ws-menu-toggle" class="ws-menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="ws-mobile-menu">
+        <svg width="18" height="14" viewBox="0 0 18 14" fill="none" aria-hidden="true">
+          <line x1="0" y1="1" x2="18" y2="1" stroke="currentColor" stroke-width="1.5"/>
+          <line x1="0" y1="7" x2="18" y2="7" stroke="currentColor" stroke-width="1.5"/>
+          <line x1="0" y1="13" x2="18" y2="13" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <div id="ws-mobile-menu" class="ws-mobile-menu" hidden>
+    <div class="ws-mobile-links">
+      <a href="../">Home</a>
+      <a href="../spaces/">Spaces</a><a href="../memberships/">Memberships</a><a href="../meetings/">Meeting Rooms</a><a href="../book/" aria-current="page">Seat Picker</a><a href="../location/">Location</a>
+      <a href="../../../">Accel Analysis &#8599;</a>
+    </div>
+    <div class="ws-mobile-actions">
+      <a class="aa-btn aa-btn-solid-dark" href="https://bookings.cloud.microsoft/book/HiCoworkingTour@NETORGFT15328873.onmicrosoft.com/?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer">Schedule a Tour</a>
+      <a class="aa-btn aa-btn-hairline-dark" href="https://hi-coworking.com/book" target="_blank" rel="noopener noreferrer">Book a Desk</a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <section class="ws-page-hero aa-on-dark">
+      <div class="aa-container">
+        <h1>Pick your seat.</h1>
+        <p class="ws-page-lead">Select a seat or room on the building floor plan to see what it includes and what it costs, then continue to booking.</p>
+        
+      </div>
+    </section>
+
+    <section class="ws-band ws-band-stone ws-picker-band" aria-labelledby="picker-heading">
+      <div class="aa-container">
+        <h2 id="picker-heading" class="visually-hidden">Floor plan seat picker</h2>
+        <div class="ws-picker">
+          <div class="ws-picker-plan">
+            <div class="ws-picker-plan-head">
+              <h3>Floor plan</h3>
+              <span>Select a seat or room</span>
+            </div>
+            <div class="ws-picker-canvas" id="ws-plan-canvas">
+              <img src="../assets/floor-plan.svg" alt="" aria-hidden="true" id="ws-plan-fallback">
+            </div>
+            <ul class="ws-picker-legend" aria-label="Seat types">
+              <li><span class="ws-legend-dot"></span>Basic</li>
+              <li><span class="ws-legend-dot"></span>Window sit-stand</li>
+              <li><span class="ws-legend-dot"></span>Equipped</li>
+              <li><span class="ws-legend-dot"></span>Private office</li>
+              <li><span class="ws-legend-dot"></span>Conference room</li>
+            </ul>
+          </div>
+
+          <aside class="ws-picker-panel" id="ws-seat-panel" aria-live="polite">
+            <div class="ws-seat-empty" id="ws-seat-empty">
+              <h3>Choose a seat</h3>
+              <p>Select D1&ndash;D7 or the conference table on the floor plan, or choose from the list below.</p>
+            </div>
+            <div class="ws-seat-detail" id="ws-seat-detail" hidden>
+              <p class="ws-seat-id" id="ws-seat-id"></p>
+              <h3 id="ws-seat-name"></h3>
+              <p class="ws-seat-position" id="ws-seat-position"></p>
+              <ul class="ws-seat-features" id="ws-seat-features"></ul>
+              <div class="ws-ledger ws-seat-rates" id="ws-seat-rates"></div>
+              <p class="ws-seat-note" id="ws-seat-note" hidden></p>
+              <div class="ws-detail-cta">
+                <a class="aa-btn aa-btn-solid-dark" id="ws-seat-book" href="https://hi-coworking.com/book" target="_blank" rel="noopener noreferrer">Book this seat <span aria-hidden="true">&rarr;</span></a>
+              </div>
+            </div>
+
+            <div class="ws-seat-list" role="list" aria-label="Seats and rooms">
+              <button type="button" role="listitem" data-seat="seat-1"><span>D1</span>Basic seat</button>
+              <button type="button" role="listitem" data-seat="seat-2"><span>D2</span>Basic seat</button>
+              <button type="button" role="listitem" data-seat="seat-3"><span>D3</span>Window sit-stand</button>
+              <button type="button" role="listitem" data-seat="seat-4"><span>D4</span>Window sit-stand</button>
+              <button type="button" role="listitem" data-seat="seat-5"><span>D5</span>Equipped seat</button>
+              <button type="button" role="listitem" data-seat="seat-6"><span>D6</span>Equipped seat</button>
+              <button type="button" role="listitem" data-seat="private-office"><span>D7</span>Private office</button>
+              <button type="button" role="listitem" data-seat="mode-conference"><span>Conf</span>Conference room</button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="ws-band ws-band-obsidian aa-on-dark ws-closing" aria-labelledby="closing-heading">
+      <div class="aa-container ws-closing-inner">
+        <div>
+          <h2 id="closing-heading">Looking for an exclusive desk all month?</h2>
+          <p>Ask us about monthly desk options, or compare memberships.</p>
+        </div>
+        <div class="ws-closing-actions">
+          <a class="aa-btn aa-btn-solid-light" href="https://bookings.cloud.microsoft/book/HiCoworkingTour@NETORGFT15328873.onmicrosoft.com/?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer">Schedule a Tour <span aria-hidden="true">&rarr;</span></a>
+          <a class="aa-btn aa-btn-hairline-light" href="tel:+17572360651">Call 757-236-0651</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="ws-footer aa-on-dark" role="contentinfo">
+    <div class="aa-container">
+      <div class="ws-footer-grid">
+        <div>
+          <a class="ws-brand" href="../">
+            <span class="ws-brand-mark-pad">
+              <img src="../../../assets/brand/accel-workspace-a.png" alt="" width="30" height="30" class="ws-brand-mark">
+            </span>
+            <span class="ws-brand-wordmark">Accel Workspace</span>
+          </a>
+          <p class="ws-footer-note">An intentionally intimate micro-coworking workspace in Carrollton, Virginia, part of the Accel Analysis ecosystem.</p>
+        </div>
+
+        <div class="ws-footer-col">
+          <h4>Workspace</h4>
+          <ul>
+            <li><a href="../spaces/">Spaces</a></li>
+            <li><a href="../memberships/">Memberships</a></li>
+            <li><a href="../meetings/">Meeting Rooms</a></li>
+            <li><a href="../book/">Seat Picker</a></li>
+            <li><a href="../location/">Location &amp; Visit</a></li>
+          </ul>
+        </div>
+
+        <div class="ws-footer-col">
+          <h4>Book</h4>
+          <ul>
+            <li><a href="https://hi-coworking.com/book" target="_blank" rel="noopener noreferrer">Book a desk</a></li>
+            <li><a href="https://hi-coworking.com/book?resource=mode-conference" target="_blank" rel="noopener noreferrer">Book for meetings</a></li>
+            <li><a href="https://hi-coworking.com/pricing" target="_blank" rel="noopener noreferrer">Join a membership</a></li>
+            <li><a href="https://bookings.cloud.microsoft/book/HiCoworkingTour@NETORGFT15328873.onmicrosoft.com/?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer">Schedule a tour</a></li>
+          </ul>
+        </div>
+
+        <div class="ws-footer-col">
+          <h4>Accel Ecosystem</h4>
+          <ul>
+            <li><a href="../../../">Accel Analysis</a></li>
+            <li><a href="https://rfx.accelanalysis.com" target="_blank" rel="noopener noreferrer">Accel Marketplace</a></li>
+            <li><a href="../">Accel Workspace</a></li>
+            <li><a href="https://displays.accelanalysis.com" target="_blank" rel="noopener noreferrer">Accel DigitalDisplays</a></li>
+          </ul>
+        </div>
+
+        <div class="ws-footer-col">
+          <h4>Visit</h4>
+          <ul>
+            <li><span>15373 Carrollton Blvd</span></li>
+            <li><span>Carrollton, VA 23314</span></li>
+            <li><span>Mon&ndash;Fri, 8 AM&ndash;5 PM</span></li>
+            <li><a href="tel:+17572360651">757-236-0651</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="ws-footer-bottom">
+        <span>&copy; 2026 Accel Analysis, LLC. All rights reserved.</span>
+        <span>15373 Carrollton Blvd, Carrollton, VA 23314</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../workspace.js"></script>
+  <script src="../seat-picker.js"></script>
+</body>
+</html>
