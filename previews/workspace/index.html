@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en" data-brand="workspace">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accel Workspace | Carrollton, VA</title>
+  <meta name="description" content="Accel Workspace — an intimate micro-coworking workspace on Carrollton Blvd, just off Route 17. Monthly memberships, day desks, conference room, and private meeting office.">
+  <meta name="theme-color" content="#070B14">
+  <link rel="icon" type="image/png" href="../../assets/brand/accel-workspace-a.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/accel-tokens.css">
+  <link rel="stylesheet" href="./workspace.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header id="ws-header" class="ws-header is-transparent" role="banner">
+    <div class="aa-container ws-header-inner">
+      <a class="ws-brand" href="#top" aria-label="Accel Workspace Home">
+        <span class="ws-brand-mark-pad">
+          <img src="../../assets/brand/accel-workspace-a.png" alt="" width="30" height="30" class="ws-brand-mark">
+        </span>
+        <span class="ws-brand-wordmark">Accel Workspace</span>
+      </a>
+
+      <nav class="ws-nav" aria-label="Primary">
+        <a href="#spaces" data-open-tab="day-desk">Spaces</a>
+        <a href="#spaces" data-open-tab="memberships">Memberships</a>
+        <a href="#meetings" data-open-tab="conference">Meeting Rooms</a>
+        <a href="#location">Location</a>
+      </nav>
+
+      <div class="ws-header-actions">
+        <a class="ws-parent-link" href="../../">Accel Analysis &#8599;</a>
+        <a class="aa-btn aa-btn-solid-dark ws-header-cta" href="https://hi-coworking.com/book" target="_blank" rel="noopener noreferrer">Book a Desk</a>
+      </div>
+
+      <button id="ws-menu-toggle" class="ws-menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="ws-mobile-menu">
+        <svg width="18" height="14" viewBox="0 0 18 14" fill="none" aria-hidden="true">
+          <line x1="0" y1="1" x2="18" y2="1" stroke="currentColor" stroke-width="1.5"/>
+          <line x1="0" y1="7" x2="18" y2="7" stroke="currentColor" stroke-width="1.5"/>
+          <line x1="0" y1="13" x2="18" y2="13" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <div id="ws-mobile-menu" class="ws-mobile-menu" hidden>
+    <div class="ws-mobile-links">
+      <a href="#spaces" data-open-tab="day-desk">Spaces</a>
+      <a href="#spaces" data-open-tab="memberships">Memberships</a>
+      <a href="#meetings" data-open-tab="conference">Meeting Rooms</a>
+      <a href="#location">Location</a>
+      <a href="../../">Accel Analysis &#8599;</a>
+    </div>
+    <div class="ws-mobile-actions">
+      <a class="aa-btn aa-btn-solid-dark" href="https://hi-coworking.com/book" target="_blank" rel="noopener noreferrer">Book a Desk</a>
+      <a class="aa-btn aa-btn-hairline-dark" href="https://bookings.cloud.microsoft/book/HiCoworkingTour@NETORGFT15328873.onmicrosoft.com/?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer">Schedule a Tour</a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- Full-Viewport Dark Dusk Hero -->
+    <section id="top" class="ws-hero aa-on-dark" aria-label="Accel Workspace overview">
+      <div class="ws-hero-media" aria-hidden="true">
+        <img src="./assets/ws-hero-lounge.jpg" alt="">
+      </div>
+
+      <div class="aa-container ws-hero-stage">
+        <div class="ws-hero-copy">
+          <p class="aa-kicker aa-kicker-accent">Carrollton &middot; Isle of Wight County</p>
+          <h1>Big ideas. Intimate space.</h1>
+          <p class="ws-hero-sub">A micro-coworking workspace on Carrollton Blvd, just off Route 17—built for focus, flexibility, and real local use.</p>
+          <div class="ws-hero-actions">
+            <a class="aa-btn aa-btn-solid-light" href="https://hi-coworking.com/book" target="_blank" rel="noopener noreferrer">Reserve a Desk <span aria-hidden="true">&rarr;</span></a>
+            <a class="aa-btn aa-btn-hairline-light" href="https://bookings.cloud.microsoft/book/HiCoworkingTour@NETORGFT15328873.onmicrosoft.com/?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer">Schedule a Tour</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="ws-hero-strip">
+        <div class="aa-container ws-hero-strip-grid">
+          <div class="ws-hero-metric">
+            <span class="ws-hero-metric-val">From $29</span>
+            <span class="ws-hero-metric-lbl">Half-day &amp; full-day desks on the floor plan</span>
+          </div>
+          <div class="ws-hero-metric">
+            <span class="ws-hero-metric-val">From $69/mo</span>
+            <span class="ws-hero-metric-lbl">Monthly memberships &middot; cancel anytime</span>
+          </div>
+          <div class="ws-hero-metric">
+            <span class="ws-hero-metric-val">Mon&ndash;Fri &middot; 8 AM&ndash;5 PM</span>
+            <span class="ws-hero-metric-lbl">15373 Carrollton Blvd, Carrollton, VA</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Explore Spaces & Plans Selector -->
+    <section id="spaces" class="ws-band ws-band-white" aria-labelledby="spaces-heading">
+      <div class="aa-container">
+        <div class="ws-section-head">
+          <div>
+            <p class="aa-kicker aa-kicker-accent">Spaces &amp; Plans</p>
+            <h2 id="spaces-heading" class="ws-section-title">Work the way your week requires.</h2>
+          </div>
+          <p class="ws-section-lead">Choose a flexible monthly membership, pick a desk for a morning or full day, or reserve private meeting space for clients and teams.</p>
+        </div>
+
+        <div class="ws-tabs" role="tablist" aria-label="Explore Accel Workspace spaces and plans">
+          <button type="button" id="tab-memberships" class="ws-tab is-active" role="tab" aria-selected="true" aria-controls="panel-memberships" data-tab="memberships" tabindex="0">
+            <span class="ws-tab-num">01</span>
+            <span class="ws-tab-label">Monthly Memberships</span>
+            <span class="ws-tab-meta">From $69/mo</span>
+          </button>
+          <button type="button" id="tab-day-desk" class="ws-tab" role="tab" aria-selected="false" aria-controls="panel-day-desk" data-tab="day-desk" tabindex="-1">
+            <span class="ws-tab-num">02</span>
+            <span class="ws-tab-label">Day Desk</span>
+            <span class="ws-tab-meta">Half days from $29</span>
+          </button>
+          <button type="button" id="tab-conference" class="ws-tab" role="tab" aria-selected="false" aria-controls="panel-conference" data-tab="conference" tabindex="-1">
+            <span class="ws-tab-num">03</span>
+            <span class="ws-tab-label">Conference Room</span>
+            <span class="ws-tab-meta">$249 weekday block</span>
+          </button>
+          <button type="button" id="tab-private-office" class="ws-tab" role="tab" aria-selected="false" aria-controls="panel-private-office" data-tab="private-office" tabindex="-1">
+            <span class="ws-tab-num">04</span>
+            <span class="ws-tab-label">Private Meeting Office</span>
+            <span class="ws-tab-meta">From $49/hr</span>
+          </button>
+        </div>
+
+        <!-- Panel 01: Monthly Memberships -->
+        <div id="panel-memberships" class="ws-panel" role="tabpanel" aria-labelledby="tab-memberships" data-panel="memberships">
+          <div class="ws-plan-grid">
+            <article class="ws-plan-col">
+              <div>
+                <p class="ws-plan-eyebrow">Entry Plan</p>
+                <h3 class="ws-plan-name">Connect</h3>
+                <div class="ws-plan-price">
+                  <span class="ws-plan-amount">$69</span>
+                  <span class="ws-plan-cadence">/ month</span>
+                </div>
+                <p class="ws-plan-summary">10 included hours every month with 10% off regular rates.</p>
+                <ul class="ws-plan-list">
+                  <li>10 included workspace hours per month</li>
+                  <li>10% off regular desk rates</li>
+                  <li>Book desks up to 14 days ahead</li>
+                  <li>Access to free community events</li>
+                </ul>
+              </div>
+              <div>
+                <a class="aa-link" href="https://hi-coworking.com/pricing" target="_blank" rel="noopener noreferrer">Choose Connect <span class="arrow" aria-hidden="true">&rarr;</span></a>
+              </div>
+            </article>
+
+            <article class="ws-plan-col is-featured">
+              <div>
+                <p class="ws-plan-eyebrow">Best for Regular Use</p>
+                <h3 class="ws-plan-name">Member</h3>
+                <div class="ws-plan-price">
+                  <span class="ws-plan-amount">$159</span>
+                  <span class="ws-plan-cadence">/ month</span>
+                </div>
+                <p class="ws-plan-summary">20 included hours every month with 20% off regular rates.</p>
+                <ul class="ws-plan-list">
+                  <li>20 included workspace hours per month</li>
+                  <li>20% off regular desk rates</li>
+                  <li>Book desks up to 30 days ahead</li>
+                  <li>10% off meeting space</li>
+                  <li>Access to free events &amp; business content</li>
+                </ul>
+              </div>
+              <div>
+                <a class="aa-link" href="https://hi-coworking.com/pricing" target="_blank" rel="noopener noreferrer">Choose Member <span class="arrow" aria-hidden="true">&rarr;</span></a>
+              </div>
+            </article>
+
+            <article class="ws-plan-col">
+              <div>
+                <p class="ws-plan-eyebrow">Full Flexibility</p>
+                <h3 class="ws-plan-name">Plus</h3>
+                <div class="ws-plan-price">
+                  <span class="ws-plan-amount">$289</span>
+                  <span class="ws-plan-cadence">/ month</span>
+                </div>
+                <p class="ws-plan-summary">30 included hours every month with 30% off regular rates.</p>
+                <ul class="ws-plan-list">
+                  <li>30 included workspace hours per month</li>
+                  <li>30% off regular desk rates</li>
+                  <li>No limit on booking ahead</li>
+                  <li>15% off meeting space</li>
+                  <li>Exclusive event access &amp; business content</li>
+                </ul>
+              </div>
+              <div>
+                <a class="aa-link" href="https://hi-coworking.com/pricing" target="_blank" rel="noopener noreferrer">Choose Plus <span class="arrow" aria-hidden="true">&rarr;</span></a>
+              </div>
+            </article>
+          </div>
+
+          <div class="ws-panel-footnote">
+            <span>All memberships include high-speed Wi-Fi and shared amenities, renew monthly, and cancel anytime.</span>
+            <a class="aa-link" href="https://hi-coworking.com/pricing" target="_blank" rel="noopener noreferrer">Compare full membership terms <span class="arrow" aria-hidden="true">&#8599;</span></a>
+          </div>
+        </div>
+
+        <!-- Panel 02: Day Desk -->
+        <div id="panel-day-desk" class="ws-panel" role="tabpanel" aria-labelledby="tab-day-desk" data-panel="day-desk" hidden>
+          <div class="ws-detail-grid">
+            <div>
+              <p class="ws-detail-price">From $29</p>
+              <p class="ws-detail-sub">Half-day &amp; full-day seating</p>
+              <p class="ws-detail-copy">Reserve a desk for a morning, an afternoon, or the full day—no monthly commitment required. Pick your exact seat directly on the floor plan before you arrive.</p>
+              <div class="ws-detail-cta">
+                <a class="aa-btn aa-btn-solid-dark" href="https://hi-coworking.com/book" target="_blank" rel="noopener noreferrer">Pick a Desk <span aria-hidden="true">&rarr;</span></a>
+                <a class="aa-btn aa-btn-hairline-dark" href="https://hi-coworking.com/spaces" target="_blank" rel="noopener noreferrer">View Floor Layout</a>
+              </div>
+            </div>
+            <div class="ws-ledger">
+              <div class="ws-ledger-row">
+                <span class="ws-ledger-key">Session Options</span>
+                <span class="ws-ledger-val">Morning, afternoon, or full day</span>
+              </div>
+              <div class="ws-ledger-row">
+                <span class="ws-ledger-key">Seat Selection</span>
+                <span class="ws-ledger-val">Choose your desk directly on the floor plan</span>
+              </div>
+              <div class="ws-ledger-row">
+                <span class="ws-ledger-key">Included</span>
+                <span class="ws-ledger-val">High-speed Wi-Fi and shared workspace amenities</span>
+              </div>
+              <div class="ws-ledger-row">
+                <span class="ws-ledger-key">Operating Hours</span>
+                <span class="ws-ledger-val">Monday&ndash;Friday, 8 AM&ndash;5 PM</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 03: Conference Room -->
+        <div id="panel-conference" class="ws-panel" role="tabpanel" aria-labelledby="tab-conference" data-panel="conference" hidden>
+          <div class="ws-detail-grid">
+            <div>
+              <p class="ws-detail-price">$249</p>
+              <p class="ws-detail-sub">Weekday block &middot; $299 evenings &amp; weekends</p>
+              <p class="ws-detail-copy">A composed, private setting for client presentations, leadership offsites, and working sessions—right on Carrollton Blvd without crossing the James River Bridge.</p>
+              <div class="ws-detail-cta">
+                <a class="aa-btn aa-btn-solid-dark" href="https://hi-coworking.com/book?resource=mode-conference" target="_blank" rel="noopener noreferrer">Book Conference Room <span aria-hidden="true">&rarr;</span></a>
+                <a class="aa-btn aa-btn-hairline-dark" href="https://bookings.cloud.microsoft/book/HiCoworkingTour@NETORGFT15328873.onmicrosoft.com/?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer">Walk the Space</a>
+              </div>
+            </div>
+            <div class="ws-ledger">
+              <div class="ws-ledger-row">
+                <span class="ws-ledger-key">Weekday Block</span>
+                <span class="ws-ledger-val">$249 per block</span>
+              </div>
+              <div class="ws-ledger-row">
+                <span class="ws-ledger-key">Evenings &amp; Weekends</span>
+                <span class="ws-ledger-val">$299 per block</span>
+              </div>
+              <div class="ws-ledger-row">
+                <span class="ws-ledger-key">Member Savings</span>
+                <span class="ws-ledger-val">10% off for Member plans &middot; 15% off for Plus plans</span>
+              </div>
+              <div class="ws-ledger-row">
+                <span class="ws-ledger-key">Location</span>
+                <span class="ws-ledger-val">15373 Carrollton Blvd, Carrollton, VA 23314</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 04: Private Meeting Office -->
+        <div id="panel-private-office" class="ws-panel" role="tabpanel" aria-labelledby="tab-private-office" data-panel="private-office" hidden>
+          <div class="ws-detail-grid">
+            <div>
+              <p class="ws-detail-price">From $49/hr</p>
+              <p class="ws-detail-sub">Private office booked by the hour</p>
+              <p class="ws-detail-copy">An enclosed, quiet private office reserved by the hour for executive calls, client consultations, interviews, and confidential work sessions.</p>
+              <div class="ws-detail-cta">
+                <a class="aa-btn aa-btn-solid-dark" href="https://hi-coworking.com/book?resource=mode-conference" target="_blank" rel="noopener noreferrer">Book Private Office <span aria-hidden="true">&rarr;</span></a>
+                <a class="aa-btn aa-btn-hairline-dark" href="https://hi-coworking.com/pricing" target="_blank" rel="noopener noreferrer">See Member Discounts</a>
+              </div>
+            </div>
+            <div class="ws-ledger">
+              <div class="ws-ledger-row">
+                <span class="ws-ledger-key">Hourly Rate</span>
+                <span class="ws-ledger-val">From $49 per hour</span>
+              </div>
+              <div class="ws-ledger-row">
+                <span class="ws-ledger-key">Member Savings</span>
+                <span class="ws-ledger-val">10% off for Member plans &middot; 15% off for Plus plans</span>
+              </div>
+              <div class="ws-ledger-row">
+                <span class="ws-ledger-key">Environment</span>
+                <span class="ws-ledger-val">Enclosed, quiet, client-ready workspace</span>
+              </div>
+              <div class="ws-ledger-row">
+                <span class="ws-ledger-key">Operating Hours</span>
+                <span class="ws-ledger-val">Monday&ndash;Friday, 8 AM&ndash;5 PM</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Warm Stone Editorial Spread: Micro-Coworking Philosophy -->
+    <section class="ws-band ws-band-stone" aria-labelledby="philosophy-heading">
+      <div class="aa-container">
+        <div class="ws-spread">
+          <div class="ws-spread-media">
+            <img src="./assets/ws-private-offices.jpg" alt="Sunlit architectural glass private office and travertine lounge at Accel Workspace" loading="lazy">
+          </div>
+          <div>
+            <p class="aa-kicker aa-kicker-accent">What Is Micro-Coworking</p>
+            <h2 id="philosophy-heading" class="ws-spread-quote">&ldquo;Big ideas don&rsquo;t require big buildings.&rdquo;</h2>
+            <p class="ws-spread-body">It&rsquo;s intentionally intimate. Instead of hundreds of desks and constant noise, Accel Workspace offers a calm, efficient workspace built around how professionals actually work today.</p>
+            <ol class="ws-principles">
+              <li><span class="ws-principle-num">01</span><span>Fewer desks, less distraction</span></li>
+              <li><span class="ws-principle-num">02</span><span>Short-term and flexible use</span></li>
+              <li><span class="ws-principle-num">03</span><span>Professional environment, no overhead</span></li>
+              <li><span class="ws-principle-num">04</span><span>Designed for productivity, not spectacle</span></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Obsidian Editorial Spread: Conference Room & Private Office -->
+    <section id="meetings" class="ws-band ws-band-obsidian aa-on-dark" aria-labelledby="meetings-heading">
+      <div class="aa-container">
+        <div class="ws-spread is-reversed">
+          <div>
+            <p class="aa-kicker aa-kicker-accent">Meetings &amp; Private Offices</p>
+            <h2 id="meetings-heading" class="ws-spread-quote">Host clients without crossing the James River Bridge.</h2>
+            <p class="ws-spread-body">Reserve the Conference Room for full-group sessions or book the Private Meeting Office by the hour. Members receive 10% off meeting space, and Plus members save 15%.</p>
+
+            <div class="ws-dark-stats">
+              <div>
+                <span class="ws-dark-stat-val">$249</span>
+                <span class="ws-dark-stat-lbl">Conference Room weekday block ($299 evenings &amp; weekends)</span>
+              </div>
+              <div>
+                <span class="ws-dark-stat-val">$49/hr</span>
+                <span class="ws-dark-stat-lbl">Private Meeting Office booked by the hour</span>
+              </div>
+            </div>
+
+            <div style="margin-top:32px;display:flex;flex-wrap:wrap;gap:14px;">
+              <a class="aa-btn aa-btn-solid-light" href="https://hi-coworking.com/book?resource=mode-conference" target="_blank" rel="noopener noreferrer">Reserve Meeting Space <span aria-hidden="true">&rarr;</span></a>
+              <a class="aa-btn aa-btn-hairline-light" href="https://bookings.cloud.microsoft/book/HiCoworkingTour@NETORGFT15328873.onmicrosoft.com/?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer">Schedule a Tour</a>
+            </div>
+          </div>
+          <div class="ws-spread-media">
+            <img src="./assets/ws-boardroom.jpg" alt="Walnut and forest-emerald executive boardroom at Accel Workspace" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pure White Location & Visit Band -->
+    <section id="location" class="ws-band ws-band-white" aria-labelledby="location-heading">
+      <div class="aa-container">
+        <div class="ws-location-grid">
+          <div>
+            <p class="aa-kicker aa-kicker-accent">Visit the Space</p>
+            <h2 id="location-heading" class="ws-section-title">Quiet mornings off Route 17.</h2>
+            <p class="ws-spread-body">Come walk the space in person, see the desks and meeting rooms, and pick the setup that fits how you work.</p>
+            <div class="ws-location-actions">
+              <a class="aa-btn aa-btn-solid-dark" href="https://bookings.cloud.microsoft/book/HiCoworkingTour@NETORGFT15328873.onmicrosoft.com/?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer">Schedule a Tour <span aria-hidden="true">&rarr;</span></a>
+              <a class="aa-btn aa-btn-hairline-dark" href="tel:+17572360651">Call 757-236-0651</a>
+            </div>
+          </div>
+
+          <div class="ws-ledger">
+            <div class="ws-ledger-row">
+              <span class="ws-ledger-key">Address</span>
+              <span class="ws-ledger-val">15373 Carrollton Blvd, Carrollton, VA 23314</span>
+            </div>
+            <div class="ws-ledger-row">
+              <span class="ws-ledger-key">Hours</span>
+              <span class="ws-ledger-val">Monday&ndash;Friday, 8 AM&ndash;5 PM</span>
+            </div>
+            <div class="ws-ledger-row">
+              <span class="ws-ledger-key">Phone</span>
+              <span class="ws-ledger-val"><a class="aa-link" href="tel:+17572360651">757-236-0651</a></span>
+            </div>
+            <div class="ws-ledger-row">
+              <span class="ws-ledger-key">Area</span>
+              <span class="ws-ledger-val">Carrollton &middot; Isle of Wight County, just off Route 17</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ws-footer aa-on-dark" role="contentinfo">
+    <div class="aa-container">
+      <div class="ws-footer-grid">
+        <div>
+          <a class="ws-brand" href="#top">
+            <span class="ws-brand-mark-pad">
+              <img src="../../assets/brand/accel-workspace-a.png" alt="" width="30" height="30" class="ws-brand-mark">
+            </span>
+            <span class="ws-brand-wordmark">Accel Workspace</span>
+          </a>
+          <p class="ws-footer-note">An intentionally intimate micro-coworking workspace in Carrollton, Virginia—part of the Accel Analysis ecosystem.</p>
+        </div>
+
+        <div class="ws-footer-col">
+          <h4>Workspace</h4>
+          <ul>
+            <li><a href="#spaces" data-open-tab="memberships">Monthly Memberships</a></li>
+            <li><a href="#spaces" data-open-tab="day-desk">Day Desk</a></li>
+            <li><a href="#spaces" data-open-tab="conference">Conference Room</a></li>
+            <li><a href="#spaces" data-open-tab="private-office">Private Meeting Office</a></li>
+            <li><a href="https://bookings.cloud.microsoft/book/HiCoworkingTour@NETORGFT15328873.onmicrosoft.com/?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer">Schedule a Tour</a></li>
+          </ul>
+        </div>
+
+        <div class="ws-footer-col">
+          <h4>Accel Ecosystem</h4>
+          <ul>
+            <li><a href="../../">Accel Analysis</a></li>
+            <li><a href="https://rfx.accelanalysis.com" target="_blank" rel="noopener noreferrer">Accel Marketplace</a></li>
+            <li><a href="#top">Accel Workspace</a></li>
+            <li><a href="https://displays.accelanalysis.com" target="_blank" rel="noopener noreferrer">Accel DigitalDisplays</a></li>
+          </ul>
+        </div>
+
+        <div class="ws-footer-col">
+          <h4>Location</h4>
+          <ul>
+            <li><span>15373 Carrollton Blvd</span></li>
+            <li><span>Carrollton, VA 23314</span></li>
+            <li><span>Mon&ndash;Fri, 8 AM&ndash;5 PM</span></li>
+            <li><a href="tel:+17572360651">757-236-0651</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="ws-footer-bottom">
+        <span>&copy; 2026 Accel Analysis, LLC. All rights reserved.</span>
+        <span>Accel Workspace &middot; Direction A Design System</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./workspace.js"></script>
+</body>
+</html>

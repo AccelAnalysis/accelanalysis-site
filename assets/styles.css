@@ -1,24 +1,26 @@
+@import url('./accel-tokens.css');
+
 :root {
-  /* Direction A — Kinetic Intelligence Palette */
-  --obsidian: #070B14;
-  --charcoal: #0F1624;
-  --charcoal-line: rgba(255, 255, 255, 0.14);
-  --charcoal-muted: rgba(255, 255, 255, 0.68);
-  --white: #FFFFFF;
-  --stone: #F6F5F1;
-  --ink: #0A0F1A;
-  --slate: #555E6F;
-  --line: rgba(10, 15, 26, 0.12);
-  --cobalt: #1459FF;
-  --cobalt-soft: rgba(20, 89, 255, 0.14);
+  /* Legacy aliases mapped to Direction A shared tokens (accel-tokens.css) */
+  --obsidian: var(--aa-obsidian);
+  --charcoal: var(--aa-charcoal);
+  --charcoal-line: var(--aa-hairline-dark);
+  --charcoal-muted: var(--aa-muted-on-dark);
+  --white: var(--aa-white);
+  --stone: var(--aa-stone);
+  --ink: var(--aa-ink);
+  --slate: var(--aa-muted);
+  --line: var(--aa-hairline-light);
+  --cobalt: var(--aa-accent);
+  --cobalt-soft: var(--aa-accent-soft);
 
   /* Sub-brand signature hairline accents */
-  --mp-accent: #39B9FF;
-  --ws-accent: #0C822B;
-  --dd-accent: #FF6E00;
+  --mp-accent: var(--aa-brand-marketplace-dark);
+  --ws-accent: var(--aa-brand-workspace);
+  --dd-accent: var(--aa-brand-displays-dark);
 
-  --max-w: 1320px;
-  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --max-w: var(--aa-max-w);
+  --ease: var(--aa-ease);
 }
 
 *, *::before, *::after { box-sizing: border-box; }
