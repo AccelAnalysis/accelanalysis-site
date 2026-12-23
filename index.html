@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Accel Analysis | Clarity. Strategy. Execution.</title>
   <meta name="description" content="Business consulting, regional intelligence, and AI readiness.">
-  <meta name="theme-color" content="#00072E">
+  <meta name="theme-color" content="#070B14">
   <link rel="icon" href="./favicon.ico" sizes="32x32">
   <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png">
   <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png">
@@ -13,76 +13,174 @@
   <link rel="manifest" href="./site.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./assets/styles.css">
 </head>
 <body data-root="." data-page="home" data-title-key="title.home">
   <div id="site-header-slot"></div>
 
   <main id="main-content">
-    <section class="hero-full" aria-label="Introduction">
-      <img class="hero-bg" src="./assets/photos/hero-skyline.webp" alt="U.S. metropolitan skyline over water">
-      <div class="hero-scrim" aria-hidden="true"></div>
-      <div class="container hero-content">
-        <p class="kicker kicker-gold" data-i18n="home.kicker">Business Consulting · Regional Intelligence · AI Readiness</p>
-        <h1 data-i18n="home.h1">Clarity. Strategy. Execution.</h1>
-        <p class="hero-sub" data-i18n="home.sub">We redesign work so people and AI work together productively—grounded in regional intelligence and backed by ready-to-use operating platforms.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="./research/" data-internal="1"><span data-i18n="home.ctaResearch">Explore Research</span> <span aria-hidden="true">&rarr;</span></a>
-          <a class="btn btn-outline-light" href="https://outlook.office.com/book/AccelAnalysis1@NETORGFT15328873.onmicrosoft.com/s/Oru7j85iDEifvq8QNV5DjQ2?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer" data-i18n="nav.book">Book a Discovery Meeting</a>
+    <section id="hero-carousel" class="hero-carousel" aria-label="Featured perspectives">
+      <div class="hero-slides" aria-hidden="true">
+        <div class="hero-slide is-active"><img src="./assets/editorial/hero-skyline.jpg" alt=""></div>
+        <div class="hero-slide"><img src="./assets/editorial/hero-energy.jpg" alt=""></div>
+        <div class="hero-slide"><img src="./assets/editorial/hero-ai.jpg" alt=""></div>
+      </div>
+
+      <div class="container hero-stage">
+        <div class="hero-copy-wrap">
+          <p id="hero-kicker" class="kicker kicker-cobalt" data-i18n="hero.s1.kicker">Business Consulting · Regional Intelligence · AI Readiness</p>
+          <h1 id="hero-h1" data-i18n="hero.s1.h1">Clarity. Strategy. Execution.</h1>
+          <p id="hero-sub" class="hero-sub" data-i18n="hero.s1.sub">Regional intelligence, executive advisory, and operating platforms built for measurable growth.</p>
+          <div class="hero-actions">
+            <a id="hero-cta" class="btn btn-solid-light" href="./research/" data-internal="1"><span data-i18n="hero.s1.cta">Explore Research</span> <span aria-hidden="true">&rarr;</span></a>
+            <a class="btn btn-hairline-light" href="https://outlook.office.com/book/AccelAnalysis1@NETORGFT15328873.onmicrosoft.com/s/Oru7j85iDEifvq8QNV5DjQ2?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer" data-i18n="nav.book">Book a Discovery Meeting</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-controls">
+        <div class="container hero-tabs" role="tablist" aria-label="Hero slides">
+          <button type="button" class="hero-tab is-active" role="tab" aria-selected="true">
+            <span class="slide-progress-track"><span class="slide-progress-fill"></span></span>
+            <span class="hero-tab-num">01</span>
+            <span class="hero-tab-label" data-i18n="hero.s1.tab">Clarity. Strategy. Execution.</span>
+          </button>
+          <button type="button" class="hero-tab" role="tab" aria-selected="false">
+            <span class="slide-progress-track"><span class="slide-progress-fill"></span></span>
+            <span class="hero-tab-num">02</span>
+            <span class="hero-tab-label" data-i18n="hero.s2.tab">Energy &amp; Competitiveness</span>
+          </button>
+          <button type="button" class="hero-tab" role="tab" aria-selected="false">
+            <span class="slide-progress-track"><span class="slide-progress-fill"></span></span>
+            <span class="hero-tab-num">03</span>
+            <span class="hero-tab-label" data-i18n="hero.s3.tab">AI Readiness &amp; Governance</span>
+          </button>
         </div>
       </div>
     </section>
 
     <section class="band band-no-border" aria-labelledby="res-heading">
-      <div class="container">
+      <div class="container" data-reveal>
         <div class="section-head">
           <div>
             <p class="kicker" data-i18n="home.res.kicker">Latest Research &amp; Studies</p>
             <h2 id="res-heading" class="section-title" data-i18n="home.res.title">Intelligence built for decisions.</h2>
           </div>
-          <a class="editorial-link" href="./research/" data-internal="1"><span data-i18n="home.res.all">View all research</span> <span aria-hidden="true">&rarr;</span></a>
+          <a class="editorial-link" href="./research/" data-internal="1"><span data-i18n="home.res.all">View all research</span> <span class="arrow" aria-hidden="true">&rarr;</span></a>
         </div>
 
         <div class="editorial-grid-3">
           <article class="editorial-story">
             <a class="story-media" href="https://cbi.accelanalysis.com" target="_blank" rel="noopener noreferrer">
-              <img src="./assets/photos/metro-river-skyline.webp" alt="Metropolitan skyline over river" loading="lazy">
+              <img src="./assets/editorial/hero-skyline.jpg" alt="Blue-hour metropolitan skyline" loading="lazy">
             </a>
             <p class="story-cat" data-i18n="home.res.c1.cat">Benchmarking Study</p>
             <h3><a href="https://cbi.accelanalysis.com" target="_blank" rel="noopener noreferrer" data-i18n="home.res.c1.title">2027.1 Regional Competitive Benchmark Index (CBI)</a></h3>
             <p data-i18n="home.res.c1.desc">387 U.S. metros and 720 Accel Marketplace markets evaluated across 36 published indicators.</p>
-            <a class="editorial-link" href="https://cbi.accelanalysis.com" target="_blank" rel="noopener noreferrer"><span data-i18n="home.res.c1.link">Explore CBI 2027.1</span> <span aria-hidden="true">&#8599;</span></a>
+            <a class="editorial-link" href="https://cbi.accelanalysis.com" target="_blank" rel="noopener noreferrer"><span data-i18n="home.res.c1.link">Explore CBI 2027.1</span> <span class="arrow" aria-hidden="true">&#8599;</span></a>
           </article>
 
           <article class="editorial-story">
             <a class="story-media" href="https://cbi.accelanalysis.com/energy-insights/" target="_blank" rel="noopener noreferrer">
-              <img src="./assets/photos/riverfront-modern.webp" alt="Regional riverfront and commercial infrastructure" loading="lazy">
+              <img src="./assets/editorial/hero-energy.jpg" alt="High-voltage regional energy grid at dusk" loading="lazy">
             </a>
             <p class="story-cat" data-i18n="home.res.c2.cat">Energy &amp; Infrastructure</p>
             <h3><a href="https://cbi.accelanalysis.com/energy-insights/" target="_blank" rel="noopener noreferrer" data-i18n="home.res.c2.title">U.S. Energy Burden &amp; Regional Competitiveness</a></h3>
             <p data-i18n="home.res.c2.desc">Power reliability, capacity, and cost context for site selection and industrial planning.</p>
-            <a class="editorial-link" href="https://cbi.accelanalysis.com/energy-insights/" target="_blank" rel="noopener noreferrer"><span data-i18n="home.res.c2.link">Read Energy Insights</span> <span aria-hidden="true">&#8599;</span></a>
+            <a class="editorial-link" href="https://cbi.accelanalysis.com/energy-insights/" target="_blank" rel="noopener noreferrer"><span data-i18n="home.res.c2.link">Read Energy Insights</span> <span class="arrow" aria-hidden="true">&#8599;</span></a>
           </article>
 
           <article class="editorial-story">
             <a class="story-media" href="./capabilities/#ai-readiness" data-internal="1">
-              <img src="./assets/photos/downtown-towers.webp" alt="Commercial district towers" loading="lazy">
+              <img src="./assets/editorial/hero-ai.jpg" alt="Architectural obsidian glass facets with cobalt light" loading="lazy">
             </a>
             <p class="story-cat" data-i18n="home.res.c3.cat">AI Readiness</p>
             <h3><a href="./capabilities/#ai-readiness" data-internal="1" data-i18n="home.res.c3.title">Set Your Team Up Before You Scale Up AI</a></h3>
             <p data-i18n="home.res.c3.desc">Install clear ownership, workflows, and measurement before deploying AI across operations.</p>
-            <a class="editorial-link" href="./capabilities/#ai-readiness" data-internal="1"><span data-i18n="home.res.c3.link">Explore AI Readiness</span> <span aria-hidden="true">&rarr;</span></a>
+            <a class="editorial-link" href="./capabilities/#ai-readiness" data-internal="1"><span data-i18n="home.res.c3.link">Explore AI Readiness</span> <span class="arrow" aria-hidden="true">&rarr;</span></a>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="cbi-live-widget" class="band band-dark" aria-labelledby="cbi-live-heading">
+      <div class="container">
+        <div class="cbi-live-grid" data-reveal>
+          <div>
+            <p class="kicker kicker-cobalt" data-i18n="cbi.live.kicker">Live Intelligence · 2027.1 Regional CBI</p>
+            <h2 id="cbi-live-heading" class="section-title" data-i18n="cbi.live.title">Explore any of 387 U.S. metros.</h2>
+            <p style="margin-top:16px;max-width:52ch" data-i18n="cbi.live.desc">Search published 2027.1 Regional Competitive Benchmark Index (CBI) standings across Economic Foundations, Economic Agents, and Desired Outcomes.</p>
+
+            <div class="cbi-search-wrap">
+              <input id="cbi-search-input" class="cbi-search-input" type="search" autocomplete="off" aria-label="Search 387 U.S. metros" data-i18n-placeholder="cbi.live.placeholder" placeholder="Search any of 387 U.S. metros — e.g., Austin, Virginia Beach, Raleigh, Bozeman...">
+              <div id="cbi-search-results" class="cbi-results" hidden></div>
+            </div>
+
+            <div class="cbi-quickpicks">
+              <span data-i18n="cbi.live.quick">Quick select:</span>
+              <button type="button" class="cbi-quick-btn is-active" data-cbsa="12420">Austin (#1)</button>
+              <button type="button" class="cbi-quick-btn" data-cbsa="14580">Bozeman (#2)</button>
+              <button type="button" class="cbi-quick-btn" data-cbsa="39580">Raleigh (#3)</button>
+              <button type="button" class="cbi-quick-btn" data-cbsa="47260">Virginia Beach (#172)</button>
+            </div>
+          </div>
+
+          <div class="cbi-readout" aria-live="polite">
+            <div class="cbi-readout-top">
+              <div>
+                <h3 id="cbi-metro-name" class="cbi-metro-name">Austin-Round Rock-San Marcos, TX</h3>
+                <p id="cbi-metro-region" class="cbi-metro-region">South Region · CBSA 12420</p>
+              </div>
+              <div class="cbi-scores-pair">
+                <div class="cbi-big-stat">
+                  <span id="cbi-metro-rank" class="cbi-big-val is-cobalt">#1 / 387</span>
+                  <span class="cbi-big-lbl" data-i18n="cbi.live.rank">National Rank</span>
+                </div>
+                <div class="cbi-big-stat">
+                  <span id="cbi-metro-score" class="cbi-big-val">79.2</span>
+                  <span class="cbi-big-lbl" data-i18n="cbi.live.score">Composite CBI</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="cbi-pillars">
+              <div>
+                <div class="cbi-pillar-head">
+                  <span data-i18n="cbi.live.p1">Economic Foundations</span>
+                  <span id="cbi-p1-val" class="cbi-pillar-val">64.0</span>
+                </div>
+                <div class="cbi-bar-track"><div id="cbi-p1-bar" class="cbi-bar-fill" style="width:64%"></div></div>
+              </div>
+              <div>
+                <div class="cbi-pillar-head">
+                  <span data-i18n="cbi.live.p2">Economic Agents</span>
+                  <span id="cbi-p2-val" class="cbi-pillar-val">90.8</span>
+                </div>
+                <div class="cbi-bar-track"><div id="cbi-p2-bar" class="cbi-bar-fill" style="width:90.8%"></div></div>
+              </div>
+              <div>
+                <div class="cbi-pillar-head">
+                  <span data-i18n="cbi.live.p3">Desired Outcomes</span>
+                  <span id="cbi-p3-val" class="cbi-pillar-val">85.4</span>
+                </div>
+                <div class="cbi-bar-track"><div id="cbi-p3-bar" class="cbi-bar-fill" style="width:85.4%"></div></div>
+              </div>
+            </div>
+
+            <a id="cbi-profile-link" class="editorial-link" href="https://cbi.accelanalysis.com/#metro/12420-austin-round-rock-san-marcos-tx" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="cbi.live.profile">Open full metro profile on CBI</span> <span class="arrow" aria-hidden="true">&#8599;</span>
+            </a>
+          </div>
         </div>
       </div>
     </section>
 
     <section class="split-band" aria-labelledby="plat-heading">
       <div class="split-media">
-        <img src="./assets/photos/coastal-pier.webp" alt="Regional coastal city horizon" loading="lazy">
+        <img src="./assets/editorial/editorial-platforms.jpg" alt="Three illuminated architectural glass monoliths representing the Accel platforms" loading="lazy">
       </div>
-      <div class="split-body">
+      <div class="split-body" data-reveal>
         <p class="kicker" data-i18n="home.plat.kicker">Operating Platforms</p>
         <h2 id="plat-heading" data-i18n="home.plat.title">Where strategy meets ready-to-use platforms.</h2>
         <p data-i18n="home.plat.desc">Accel Analysis leads with intelligence and advisory. Three endorsed platforms extend that strategy into procurement, physical and virtual presence, and self-serve displays.</p>
@@ -116,18 +214,18 @@
           </a>
         </div>
 
-        <a class="editorial-link" href="./platforms/" data-internal="1"><span data-i18n="home.plat.link">Explore all platforms</span> <span aria-hidden="true">&rarr;</span></a>
+        <a class="editorial-link" href="./platforms/" data-internal="1"><span data-i18n="home.plat.link">Explore all platforms</span> <span class="arrow" aria-hidden="true">&rarr;</span></a>
       </div>
     </section>
 
-    <section class="band band-ice" aria-labelledby="ind-heading">
-      <div class="container">
+    <section class="band band-stone" aria-labelledby="ind-heading">
+      <div class="container" data-reveal>
         <div class="section-head">
           <div>
             <p class="kicker" data-i18n="home.ind.kicker">Industries We Serve</p>
             <h2 id="ind-heading" class="section-title" data-i18n="home.ind.title">Focused where data and execution matter.</h2>
           </div>
-          <a class="editorial-link" href="./industries/" data-internal="1"><span data-i18n="home.ind.link">Explore industries</span> <span aria-hidden="true">&rarr;</span></a>
+          <a class="editorial-link" href="./industries/" data-internal="1"><span data-i18n="home.ind.link">Explore industries</span> <span class="arrow" aria-hidden="true">&rarr;</span></a>
         </div>
 
         <div class="industry-switcher">
@@ -152,22 +250,22 @@
 
           <div class="industry-stage" role="tabpanel" aria-live="polite">
             <div class="industry-stage-media">
-              <img id="ind-stage-img" src="./assets/photos/metro-river-skyline.webp" alt="Existing Enterprise">
+              <img id="ind-stage-img" src="./assets/editorial/editorial-advisory.jpg" alt="Existing Enterprise">
             </div>
             <h3 id="ind-stage-title" data-i18n="home.ind.t1">Existing Enterprise</h3>
             <p id="ind-stage-desc" data-i18n="home.ind.d1">Clarify revenue streams, strengthen lead conversion, and redesign workflows so people and AI deliver measurable productivity.</p>
-            <a class="editorial-link" href="./industries/" data-internal="1"><span data-i18n="home.ind.link">Explore industries</span> <span aria-hidden="true">&rarr;</span></a>
+            <a class="editorial-link" href="./industries/" data-internal="1"><span data-i18n="home.ind.link">Explore industries</span> <span class="arrow" aria-hidden="true">&rarr;</span></a>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="band band-midnight" aria-labelledby="met-heading">
-      <div class="container">
+    <section class="band band-dark" aria-labelledby="met-heading">
+      <div class="container" data-reveal>
         <div class="section-head">
           <div>
-            <p class="kicker kicker-gold" data-i18n="home.met.kicker">Accel at a Glance</p>
-            <h2 id="met-heading" class="section-title" data-i18n="home.h1">Clarity. Strategy. Execution.</h2>
+            <p class="kicker kicker-cobalt" data-i18n="home.met.kicker">Accel at a Glance</p>
+            <h2 id="met-heading" class="section-title" data-i18n="hero.s1.h1">Clarity. Strategy. Execution.</h2>
           </div>
         </div>
         <div class="metrics-grid">
@@ -192,7 +290,7 @@
     </section>
 
     <section class="band" aria-labelledby="quotes-heading">
-      <div class="container">
+      <div class="container" data-reveal>
         <div class="section-head">
           <div>
             <p class="kicker" data-i18n="home.quotes.kicker">Client Voices</p>
@@ -207,16 +305,16 @@
       </div>
     </section>
 
-    <section class="band band-midnight" aria-labelledby="cta-heading">
-      <div class="container cta-band-inner">
+    <section class="band band-dark" aria-labelledby="cta-heading">
+      <div class="container cta-band-inner" data-reveal>
         <div class="cta-band-copy">
-          <p class="kicker kicker-gold" data-i18n="cta.kicker">Next Step</p>
+          <p class="kicker kicker-cobalt" data-i18n="cta.kicker">Next Step</p>
           <h2 id="cta-heading" data-i18n="cta.title">Ready to clarify your next move?</h2>
           <p data-i18n="cta.desc">Schedule a discovery conversation or benchmark your organization with our 3-element readiness assessment.</p>
         </div>
         <div class="cta-band-actions">
-          <a class="btn btn-primary" href="https://outlook.office.com/book/AccelAnalysis1@NETORGFT15328873.onmicrosoft.com/s/Oru7j85iDEifvq8QNV5DjQ2?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer" data-i18n="nav.book">Book a Discovery Meeting</a>
-          <a class="btn btn-outline-light" href="https://forms.office.com/r/bMSc12r3Bz" target="_blank" rel="noopener noreferrer" data-i18n="cta.assess">Take AI Readiness Assessment</a>
+          <a class="btn btn-solid-light" href="https://outlook.office.com/book/AccelAnalysis1@NETORGFT15328873.onmicrosoft.com/s/Oru7j85iDEifvq8QNV5DjQ2?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer" data-i18n="nav.book">Book a Discovery Meeting</a>
+          <a class="btn btn-hairline-light" href="https://forms.office.com/r/bMSc12r3Bz" target="_blank" rel="noopener noreferrer" data-i18n="cta.assess">Take AI Readiness Assessment</a>
         </div>
       </div>
     </section>

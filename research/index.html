@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Research & Regional Intelligence | Accel Analysis</title>
   <meta name="description" content="Published U.S. benchmarking studies and regional energy intelligence from Accel Analysis.">
-  <meta name="theme-color" content="#00072E">
+  <meta name="theme-color" content="#070B14">
   <link rel="icon" href="../favicon.ico" sizes="32x32">
   <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
   <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
@@ -13,7 +13,7 @@
   <link rel="manifest" href="../site.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/styles.css">
 </head>
 <body data-root=".." data-page="research" data-title-key="title.research">
@@ -22,7 +22,7 @@
   <main id="main-content">
     <section class="page-hero">
       <div class="container">
-        <p class="kicker kicker-gold" data-i18n="res.kicker">Accel Analysis Research</p>
+        <p class="kicker kicker-cobalt" data-i18n="res.kicker">Accel Analysis Research</p>
         <h1 data-i18n="res.h1">Research &amp; Regional Intelligence</h1>
         <p data-i18n="res.sub">Published U.S. benchmarking studies and energy intelligence built for executives, economic developers, and site selectors.</p>
       </div>
@@ -30,21 +30,93 @@
 
     <section class="split-band" aria-labelledby="spot-heading">
       <div class="split-media">
-        <img src="../assets/photos/metro-river-skyline.webp" alt="U.S. metropolitan skyline">
+        <img src="../assets/editorial/hero-skyline.jpg" alt="Blue-hour metropolitan skyline">
       </div>
-      <div class="split-body">
+      <div class="split-body" data-reveal>
         <p class="kicker" data-i18n="res.spot.kicker">Flagship Study · 2027.1 Release</p>
         <h2 id="spot-heading" data-i18n="res.spot.title">Regional Competitive Benchmark Index (CBI)</h2>
         <p data-i18n="res.spot.desc">Compare 387 U.S. metros and 720 Accel Marketplace markets across 36 indicators, switch between overlapping geographies, and export publication-ready profiles.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="https://cbi.accelanalysis.com" target="_blank" rel="noopener noreferrer"><span data-i18n="res.spot.cta1">Open CBI 2027.1</span> <span aria-hidden="true">&#8599;</span></a>
-          <a class="btn btn-outline-dark" href="https://cbi.accelanalysis.com/#methodology" target="_blank" rel="noopener noreferrer" data-i18n="res.spot.cta2">Read Methodology</a>
+          <a class="btn btn-solid-dark" href="https://cbi.accelanalysis.com" target="_blank" rel="noopener noreferrer"><span data-i18n="res.spot.cta1">Open CBI 2027.1</span> <span aria-hidden="true">&#8599;</span></a>
+          <a class="btn btn-hairline-dark" href="https://cbi.accelanalysis.com/#methodology" target="_blank" rel="noopener noreferrer" data-i18n="res.spot.cta2">Read Methodology</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="cbi-live-widget" class="band band-dark" aria-labelledby="cbi-live-heading">
+      <div class="container">
+        <div class="cbi-live-grid" data-reveal>
+          <div>
+            <p class="kicker kicker-cobalt" data-i18n="cbi.live.kicker">Live Intelligence · 2027.1 Regional CBI</p>
+            <h2 id="cbi-live-heading" class="section-title" data-i18n="cbi.live.title">Explore any of 387 U.S. metros.</h2>
+            <p style="margin-top:16px;max-width:52ch" data-i18n="cbi.live.desc">Search published 2027.1 Regional Competitive Benchmark Index (CBI) standings across Economic Foundations, Economic Agents, and Desired Outcomes.</p>
+
+            <div class="cbi-search-wrap">
+              <input id="cbi-search-input" class="cbi-search-input" type="search" autocomplete="off" aria-label="Search 387 U.S. metros" data-i18n-placeholder="cbi.live.placeholder" placeholder="Search any of 387 U.S. metros — e.g., Austin, Virginia Beach, Raleigh, Bozeman...">
+              <div id="cbi-search-results" class="cbi-results" hidden></div>
+            </div>
+
+            <div class="cbi-quickpicks">
+              <span data-i18n="cbi.live.quick">Quick select:</span>
+              <button type="button" class="cbi-quick-btn is-active" data-cbsa="12420">Austin (#1)</button>
+              <button type="button" class="cbi-quick-btn" data-cbsa="14580">Bozeman (#2)</button>
+              <button type="button" class="cbi-quick-btn" data-cbsa="39580">Raleigh (#3)</button>
+              <button type="button" class="cbi-quick-btn" data-cbsa="47260">Virginia Beach (#172)</button>
+            </div>
+          </div>
+
+          <div class="cbi-readout" aria-live="polite">
+            <div class="cbi-readout-top">
+              <div>
+                <h3 id="cbi-metro-name" class="cbi-metro-name">Austin-Round Rock-San Marcos, TX</h3>
+                <p id="cbi-metro-region" class="cbi-metro-region">South Region · CBSA 12420</p>
+              </div>
+              <div class="cbi-scores-pair">
+                <div class="cbi-big-stat">
+                  <span id="cbi-metro-rank" class="cbi-big-val is-cobalt">#1 / 387</span>
+                  <span class="cbi-big-lbl" data-i18n="cbi.live.rank">National Rank</span>
+                </div>
+                <div class="cbi-big-stat">
+                  <span id="cbi-metro-score" class="cbi-big-val">79.2</span>
+                  <span class="cbi-big-lbl" data-i18n="cbi.live.score">Composite CBI</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="cbi-pillars">
+              <div>
+                <div class="cbi-pillar-head">
+                  <span data-i18n="cbi.live.p1">Economic Foundations</span>
+                  <span id="cbi-p1-val" class="cbi-pillar-val">64.0</span>
+                </div>
+                <div class="cbi-bar-track"><div id="cbi-p1-bar" class="cbi-bar-fill" style="width:64%"></div></div>
+              </div>
+              <div>
+                <div class="cbi-pillar-head">
+                  <span data-i18n="cbi.live.p2">Economic Agents</span>
+                  <span id="cbi-p2-val" class="cbi-pillar-val">90.8</span>
+                </div>
+                <div class="cbi-bar-track"><div id="cbi-p2-bar" class="cbi-bar-fill" style="width:90.8%"></div></div>
+              </div>
+              <div>
+                <div class="cbi-pillar-head">
+                  <span data-i18n="cbi.live.p3">Desired Outcomes</span>
+                  <span id="cbi-p3-val" class="cbi-pillar-val">85.4</span>
+                </div>
+                <div class="cbi-bar-track"><div id="cbi-p3-bar" class="cbi-bar-fill" style="width:85.4%"></div></div>
+              </div>
+            </div>
+
+            <a id="cbi-profile-link" class="editorial-link" href="https://cbi.accelanalysis.com/#metro/12420-austin-round-rock-san-marcos-tx" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="cbi.live.profile">Open full metro profile on CBI</span> <span class="arrow" aria-hidden="true">&#8599;</span>
+            </a>
+          </div>
         </div>
       </div>
     </section>
 
     <section class="band" aria-labelledby="cat-heading">
-      <div class="container">
+      <div class="container" data-reveal>
         <div class="section-head">
           <div>
             <p class="kicker" data-i18n="res.cat.kicker">Published &amp; Upcoming</p>
@@ -59,7 +131,7 @@
               <h3 data-i18n="res.cat.s1.title">Regional Competitive Benchmark Index (CBI)</h3>
               <p data-i18n="res.cat.s1.desc">Full U.S. metro and Marketplace market profiles with pillar-level scores, peer comparisons, and PDF exports.</p>
             </div>
-            <a class="editorial-link" href="https://cbi.accelanalysis.com" target="_blank" rel="noopener noreferrer"><span data-i18n="res.cat.s1.link">Launch study</span> <span aria-hidden="true">&#8599;</span></a>
+            <a class="editorial-link" href="https://cbi.accelanalysis.com" target="_blank" rel="noopener noreferrer"><span data-i18n="res.cat.s1.link">Launch study</span> <span class="arrow" aria-hidden="true">&#8599;</span></a>
           </article>
 
           <article class="catalog-row">
@@ -68,30 +140,30 @@
               <h3 data-i18n="res.cat.s2.title">U.S. Energy Burden &amp; Regional Competitiveness</h3>
               <p data-i18n="res.cat.s2.desc">Regional energy reliability, power cost, and infrastructure context paired with CBI economic indicators.</p>
             </div>
-            <a class="editorial-link" href="https://cbi.accelanalysis.com/energy-insights/" target="_blank" rel="noopener noreferrer"><span data-i18n="res.cat.s2.link">Open Energy Insights</span> <span aria-hidden="true">&#8599;</span></a>
+            <a class="editorial-link" href="https://cbi.accelanalysis.com/energy-insights/" target="_blank" rel="noopener noreferrer"><span data-i18n="res.cat.s2.link">Open Energy Insights</span> <span class="arrow" aria-hidden="true">&#8599;</span></a>
           </article>
 
           <article class="catalog-row">
-            <span class="catalog-status catalog-status-gold" data-i18n="res.cat.s3.status">Upcoming · 2027.2</span>
+            <span class="catalog-status" data-i18n="res.cat.s3.status">Upcoming · 2027.2</span>
             <div class="catalog-body">
               <h3 data-i18n="res.cat.s3.title">2027.2 Regional CBI Update</h3>
               <p data-i18n="res.cat.s3.desc">Expanded county-level energy data and refreshed regional indicators. Subscribe for release notification.</p>
             </div>
-            <a class="editorial-link" href="https://cbi.accelanalysis.com/#subscribe" target="_blank" rel="noopener noreferrer"><span data-i18n="res.cat.s3.link">Subscribe for updates</span> <span aria-hidden="true">&#8599;</span></a>
+            <a class="editorial-link" href="https://cbi.accelanalysis.com/#subscribe" target="_blank" rel="noopener noreferrer"><span data-i18n="res.cat.s3.link">Subscribe for updates</span> <span class="arrow" aria-hidden="true">&#8599;</span></a>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="band band-midnight">
-      <div class="container cta-band-inner">
+    <section class="band band-dark">
+      <div class="container cta-band-inner" data-reveal>
         <div class="cta-band-copy">
-          <p class="kicker kicker-gold" data-i18n="cta.kicker">Next Step</p>
+          <p class="kicker kicker-cobalt" data-i18n="cta.kicker">Next Step</p>
           <h2 data-i18n="res.comm.title">Commission custom regional research.</h2>
           <p data-i18n="res.comm.desc">Pair CBI data with tailored site selection, target-industry analysis, and executive briefings.</p>
         </div>
         <div class="cta-band-actions">
-          <a class="btn btn-primary" href="../contact/" data-internal="1" data-i18n="res.comm.cta">Contact our team</a>
+          <a class="btn btn-solid-light" href="../contact/" data-internal="1" data-i18n="res.comm.cta">Contact our team</a>
         </div>
       </div>
     </section>

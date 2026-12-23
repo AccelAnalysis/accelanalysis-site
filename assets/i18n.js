@@ -1,6 +1,5 @@
 window.ACCEL_I18N = {
   en: {
-    // Meta titles
     "title.home": "Accel Analysis | Clarity. Strategy. Execution.",
     "title.research": "Research & Regional Intelligence | Accel Analysis",
     "title.capabilities": "Capabilities | Accel Analysis",
@@ -9,9 +8,7 @@ window.ACCEL_I18N = {
     "title.about": "About | Accel Analysis",
     "title.contact": "Contact | Accel Analysis",
 
-    // Global nav & announcement
     "skip": "Skip to main content",
-    "announce.text": "2027.1 Regional Competitive Benchmark Index & Energy Insights now live",
     "nav.research": "Research",
     "nav.capabilities": "Capabilities",
     "nav.industries": "Industries",
@@ -20,6 +17,50 @@ window.ACCEL_I18N = {
     "nav.contact": "Contact",
     "nav.book": "Book a Discovery Meeting",
     "nav.menu": "Open navigation menu",
+
+    // Mega-menu leads
+    "mega.res.title": "Published Intelligence",
+    "mega.res.desc": "U.S. metro competitiveness, local markets, and regional energy data built for leadership decisions.",
+    "mega.cap.title": "Advisory & Readiness",
+    "mega.cap.desc": "We install the operating foundations that align leadership, workflows, and AI.",
+    "mega.ind.title": "Sectors We Serve",
+    "mega.ind.desc": "Grounded regional intelligence and execution across ten-plus target industries.",
+    "mega.plat.title": "The Accel Ecosystem",
+    "mega.plat.desc": "Three focused operating platforms extending Accel Analysis strategy into daily execution.",
+
+    // Hero Carousel Slides
+    "hero.s1.kicker": "Business Consulting · Regional Intelligence · AI Readiness",
+    "hero.s1.h1": "Clarity. Strategy. Execution.",
+    "hero.s1.sub": "Regional intelligence, executive advisory, and operating platforms built for measurable growth.",
+    "hero.s1.cta": "Explore Research",
+    "hero.s1.tab": "Clarity. Strategy. Execution.",
+
+    "hero.s2.kicker": "2027.1 Regional CBI · Energy Insights",
+    "hero.s2.h1": "Where Energy Meets Competitiveness.",
+    "hero.s2.sub": "County- and market-level energy burden across 387 U.S. metros and 720 Accel Marketplace markets.",
+    "hero.s2.cta": "Explore Energy Insights",
+    "hero.s2.tab": "Energy & Competitiveness",
+
+    "hero.s3.kicker": "AI Readiness & Work Redesign",
+    "hero.s3.h1": "Set Your Team Up Before You Scale Up AI.",
+    "hero.s3.sub": "Governance, workflows, and readiness engineered before deployment so people and AI deliver real productivity.",
+    "hero.s3.cta": "Explore AI Readiness",
+    "hero.s3.tab": "AI Readiness & Governance",
+
+    // Live CBI Intelligence Bar
+    "cbi.live.kicker": "Live Intelligence · 2027.1 Regional CBI",
+    "cbi.live.title": "Explore any of 387 U.S. metros.",
+    "cbi.live.desc": "Search published 2027.1 Regional Competitive Benchmark Index (CBI) standings across Economic Foundations, Economic Agents, and Desired Outcomes.",
+    "cbi.live.placeholder": "Search any of 387 U.S. metros — e.g., Austin, Virginia Beach, Raleigh, Bozeman...",
+    "cbi.live.quick": "Quick select:",
+    "cbi.live.rank": "National Rank",
+    "cbi.live.score": "Composite CBI",
+    "cbi.live.p1": "Economic Foundations",
+    "cbi.live.p2": "Economic Agents",
+    "cbi.live.p3": "Desired Outcomes",
+    "cbi.live.profile": "Open full metro profile on CBI",
+    "cbi.live.region": "Region",
+    "cbi.live.noMatch": "No matching U.S. metro found.",
 
     // Footer
     "footer.tagline": "Business consulting, regional intelligence, and AI readiness.",
@@ -31,15 +72,9 @@ window.ACCEL_I18N = {
     "footer.energy": "Energy Insights",
     "footer.terms": "Terms",
     "footer.copyright": "Copyright © 2026 Accel Analysis, LLC — All Rights Reserved.",
-    "footer.photos": "Regional photography from the Accel Analysis CBI archive.",
+    "footer.photos": "Carrollton, Virginia · Regional Competitive Benchmark Index (CBI) 2027.1.",
 
-    // Home Hero
-    "home.kicker": "Business Consulting · Regional Intelligence · AI Readiness",
-    "home.h1": "Clarity. Strategy. Execution.",
-    "home.sub": "We redesign work so people and AI work together productively—grounded in regional intelligence and backed by ready-to-use operating platforms.",
-    "home.ctaResearch": "Explore Research",
-
-    // Home Latest Research
+    // Home Research Strip
     "home.res.kicker": "Latest Research & Studies",
     "home.res.title": "Intelligence built for decisions.",
     "home.res.all": "View all research",
@@ -78,14 +113,12 @@ window.ACCEL_I18N = {
     "home.ind.d4": "Build durable operating systems across Defense, Manufacturing, Construction, and multi-location operators.",
     "home.ind.link": "Explore industries",
 
-    // Home Metrics
+    // Home Metrics & Quotes & CTA
     "home.met.kicker": "Accel at a Glance",
     "home.met.m1": "Companies Supported",
     "home.met.m2": "Economic Impact",
     "home.met.m3": "U.S. Metros Benchmarked",
     "home.met.m4": "Accel Marketplace Markets",
-
-    // Home Quotes & Closing CTA
     "home.quotes.kicker": "Client Voices",
     "quote.1": "“Accel Analysis helped us clarify our revenue streams.”",
     "quote.2": "“We are now converting leads that we had not previously captured.”",
@@ -225,7 +258,6 @@ window.ACCEL_I18N = {
     "title.contact": "Contacto | Accel Analysis",
 
     "skip": "Saltar al contenido principal",
-    "announce.text": "Regional Competitive Benchmark Index (CBI) 2027.1 y Energy Insights ya disponibles",
     "nav.research": "Investigación",
     "nav.capabilities": "Capacidades",
     "nav.industries": "Industrias",
@@ -234,6 +266,47 @@ window.ACCEL_I18N = {
     "nav.contact": "Contacto",
     "nav.book": "Agendar Reunión",
     "nav.menu": "Abrir menú de navegación",
+
+    "mega.res.title": "Inteligencia Publicada",
+    "mega.res.desc": "Competitividad metropolitana de EE. UU., mercados locales y datos energéticos para decidir con precisión.",
+    "mega.cap.title": "Asesoría y Preparación",
+    "mega.cap.desc": "Instalamos las bases operativas que alinean liderazgo, procesos e inteligencia artificial.",
+    "mega.ind.title": "Sectores que Atendemos",
+    "mega.ind.desc": "Inteligencia regional y ejecución en más de diez industrias clave.",
+    "mega.plat.title": "El Ecosistema Accel",
+    "mega.plat.desc": "Tres plataformas enfocadas que llevan la estrategia de Accel Analysis a la operación diaria.",
+
+    "hero.s1.kicker": "Consultoría Empresarial · Inteligencia Regional · Preparación para IA",
+    "hero.s1.h1": "Claridad. Estrategia. Ejecución.",
+    "hero.s1.sub": "Inteligencia regional, asesoría ejecutiva y plataformas operativas diseñadas para un crecimiento medible.",
+    "hero.s1.cta": "Explorar Investigación",
+    "hero.s1.tab": "Claridad. Estrategia. Ejecución.",
+
+    "hero.s2.kicker": "CBI Regional 2027.1 · Energy Insights",
+    "hero.s2.h1": "Donde la Energía Impulsa la Competitividad.",
+    "hero.s2.sub": "Carga energética por condado y mercado en 387 metrópolis de EE. UU. y 720 mercados de Accel Marketplace.",
+    "hero.s2.cta": "Explorar Energy Insights",
+    "hero.s2.tab": "Energía y Competitividad",
+
+    "hero.s3.kicker": "Preparación para IA y Rediseño",
+    "hero.s3.h1": "Prepara a tu Equipo Antes de Escalar la IA.",
+    "hero.s3.sub": "Gobernanza, flujos y preparación diseñados antes del despliegue para lograr productividad real.",
+    "hero.s3.cta": "Explorar Preparación IA",
+    "hero.s3.tab": "Preparación y Gobernanza IA",
+
+    "cbi.live.kicker": "Inteligencia en Vivo · CBI Regional 2027.1",
+    "cbi.live.title": "Explora cualquiera de las 387 metrópolis de EE. UU.",
+    "cbi.live.desc": "Consulta los resultados publicados 2027.1 del Regional Competitive Benchmark Index (CBI) en Fundamentos Económicos, Agentes Económicos y Resultados Deseados.",
+    "cbi.live.placeholder": "Busca entre 387 metrópolis — ej. Austin, Virginia Beach, Raleigh, Bozeman...",
+    "cbi.live.quick": "Selección rápida:",
+    "cbi.live.rank": "Puesto Nacional",
+    "cbi.live.score": "CBI Compuesto",
+    "cbi.live.p1": "Fundamentos Económicos",
+    "cbi.live.p2": "Agentes Económicos",
+    "cbi.live.p3": "Resultados Deseados",
+    "cbi.live.profile": "Abrir perfil completo en CBI",
+    "cbi.live.region": "Región",
+    "cbi.live.noMatch": "No se encontraron metrópolis coincidentes.",
 
     "footer.tagline": "Consultoría empresarial, inteligencia regional y preparación para la IA.",
     "footer.col.research": "Investigación",
@@ -244,12 +317,7 @@ window.ACCEL_I18N = {
     "footer.energy": "Energy Insights",
     "footer.terms": "Términos",
     "footer.copyright": "Copyright © 2026 Accel Analysis, LLC — Todos los derechos reservados.",
-    "footer.photos": "Fotografía regional del archivo CBI de Accel Analysis.",
-
-    "home.kicker": "Consultoría Empresarial · Inteligencia Regional · Preparación para IA",
-    "home.h1": "Claridad. Estrategia. Ejecución.",
-    "home.sub": "Rediseñamos el trabajo para que personas e IA colaboren con productividad real, respaldados por inteligencia regional y plataformas listas para operar.",
-    "home.ctaResearch": "Explorar Investigación",
+    "footer.photos": "Carrollton, Virginia · Regional Competitive Benchmark Index (CBI) 2027.1.",
 
     "home.res.kicker": "Últimos Estudios e Investigación",
     "home.res.title": "Inteligencia diseñada para decidir.",
@@ -292,7 +360,6 @@ window.ACCEL_I18N = {
     "home.met.m2": "Impacto Económico",
     "home.met.m3": "Metrópolis de EE. UU. Evaluadas",
     "home.met.m4": "Mercados de Accel Marketplace",
-
     "home.quotes.kicker": "Voces de Clientes",
     "quote.1": "“Accel Analysis nos ayudó a clarificar nuestras fuentes de ingresos.”",
     "quote.2": "“Ahora convertimos clientes potenciales que antes no lográbamos captar.”",
@@ -426,7 +493,6 @@ window.ACCEL_I18N = {
     "title.contact": "Contact | Accel Analysis",
 
     "skip": "Aller au contenu principal",
-    "announce.text": "Regional Competitive Benchmark Index (CBI) 2027.1 et Energy Insights maintenant en ligne",
     "nav.research": "Recherche",
     "nav.capabilities": "Expertises",
     "nav.industries": "Secteurs",
@@ -435,6 +501,47 @@ window.ACCEL_I18N = {
     "nav.contact": "Contact",
     "nav.book": "Prendre Rendez-vous",
     "nav.menu": "Ouvrir le menu de navigation",
+
+    "mega.res.title": "Intelligence Publiée",
+    "mega.res.desc": "Compétitivité métropolitaine américaine, marchés locaux et données énergétiques pour décider.",
+    "mega.cap.title": "Conseil et Préparation",
+    "mega.cap.desc": "Nous installons les fondations opérationnelles qui alignent direction, processus et IA.",
+    "mega.ind.title": "Secteurs Accompagnés",
+    "mega.ind.desc": "Intelligence régionale et exécution sur plus de dix secteurs clés.",
+    "mega.plat.title": "L’Écosystème Accel",
+    "mega.plat.desc": "Trois plateformes ciblées prolongeant la stratégie d’Accel Analysis au quotidien.",
+
+    "hero.s1.kicker": "Conseil aux Entreprises · Intelligence Régionale · Préparation à l’IA",
+    "hero.s1.h1": "Clarté. Stratégie. Exécution.",
+    "hero.s1.sub": "Intelligence régionale, conseil de direction et plateformes opérationnelles pour une croissance mesurable.",
+    "hero.s1.cta": "Explorer la Recherche",
+    "hero.s1.tab": "Clarté. Stratégie. Exécution.",
+
+    "hero.s2.kicker": "CBI Régional 2027.1 · Energy Insights",
+    "hero.s2.h1": "Là où l’Énergie Façonne la Compétitivité.",
+    "hero.s2.sub": "Charge énergétique par comté et par marché sur 387 métropoles américaines et 720 marchés Accel Marketplace.",
+    "hero.s2.cta": "Explorer Energy Insights",
+    "hero.s2.tab": "Énergie et Compétitivité",
+
+    "hero.s3.kicker": "Préparation à l’IA et Refonte",
+    "hero.s3.h1": "Préparez Votre Équipe Avant de Déployer l’IA.",
+    "hero.s3.sub": "Gouvernance, processus et préparation conçus avant le déploiement pour une productivité concrète.",
+    "hero.s3.cta": "Explorer Préparation IA",
+    "hero.s3.tab": "Préparation et Gouvernance IA",
+
+    "cbi.live.kicker": "Intelligence en Direct · CBI Régional 2027.1",
+    "cbi.live.title": "Explorez chacune des 387 métropoles américaines.",
+    "cbi.live.desc": "Consultez les classements publiés 2027.1 du Regional Competitive Benchmark Index (CBI) sur les Fondations Économiques, Agents Économiques et Résultats Attendus.",
+    "cbi.live.placeholder": "Rechercher parmi 387 métropoles — ex. Austin, Virginia Beach, Raleigh, Bozeman...",
+    "cbi.live.quick": "Accès rapide :",
+    "cbi.live.rank": "Rang National",
+    "cbi.live.score": "Score CBI",
+    "cbi.live.p1": "Fondations Économiques",
+    "cbi.live.p2": "Agents Économiques",
+    "cbi.live.p3": "Résultats Attendus",
+    "cbi.live.profile": "Ouvrir le profil complet sur CBI",
+    "cbi.live.region": "Région",
+    "cbi.live.noMatch": "Aucune métropole correspondante.",
 
     "footer.tagline": "Conseil aux entreprises, intelligence régionale et préparation à l’IA.",
     "footer.col.research": "Recherche",
@@ -445,12 +552,7 @@ window.ACCEL_I18N = {
     "footer.energy": "Energy Insights",
     "footer.terms": "Conditions",
     "footer.copyright": "Copyright © 2026 Accel Analysis, LLC — Tous droits réservés.",
-    "footer.photos": "Photographies régionales issues des archives CBI d’Accel Analysis.",
-
-    "home.kicker": "Conseil aux Entreprises · Intelligence Régionale · Préparation à l’IA",
-    "home.h1": "Clarté. Stratégie. Exécution.",
-    "home.sub": "Nous repensons le travail pour que vos équipes et l’IA produisent ensemble des résultats concrets, appuyés par l’intelligence régionale et des plateformes prêtes à l’emploi.",
-    "home.ctaResearch": "Explorer la Recherche",
+    "footer.photos": "Carrollton, Virginie · Regional Competitive Benchmark Index (CBI) 2027.1.",
 
     "home.res.kicker": "Dernières Études et Recherches",
     "home.res.title": "L’intelligence conçue pour décider.",
@@ -493,7 +595,6 @@ window.ACCEL_I18N = {
     "home.met.m2": "Impact Économique",
     "home.met.m3": "Métropoles US Évaluées",
     "home.met.m4": "Marchés Accel Marketplace",
-
     "home.quotes.kicker": "Témoignages Clients",
     "quote.1": "« Accel Analysis nous a aidés à clarifier nos sources de revenus. »",
     "quote.2": "« Nous convertissons désormais des prospects que nous ne capturions pas auparavant. »",
