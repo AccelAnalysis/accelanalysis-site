@@ -14,10 +14,10 @@
   <link rel="stylesheet" href="../../../assets/accel-tokens.css">
   <link rel="stylesheet" href="../workspace.css">
 </head>
-<body class="ws-inner">
+<body class="ws-inner ws-has-hero">
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <header id="ws-header" class="ws-header ws-header-solid" role="banner" data-hero="light">
+  <header id="ws-header" class="ws-header is-transparent" role="banner" data-hero="dark">
     <div class="aa-container ws-header-inner">
       <a class="ws-brand" href="../" aria-label="Accel Workspace Home">
         <span class="ws-brand-mark-pad">
@@ -27,10 +27,16 @@
       </a>
 
       <nav class="ws-nav" aria-label="Primary">
-        <a href="../spaces/">Spaces</a><a href="../memberships/">Memberships</a><a href="../meetings/">Meeting Rooms</a><a href="../book/" aria-current="page">Seat Picker</a><a href="../location/">Location</a>
+        <div class="ws-nav-item" data-mega="spaces"><a class="ws-nav-link" href="../spaces/" aria-haspopup="true" aria-expanded="false" aria-controls="ws-mega-panel">Spaces</a></div>
+        <div class="ws-nav-item" data-mega="memberships"><a class="ws-nav-link" href="../memberships/" aria-haspopup="true" aria-expanded="false" aria-controls="ws-mega-panel">Memberships</a></div>
+        <div class="ws-nav-item" data-mega="meetings"><a class="ws-nav-link" href="../meetings/" aria-haspopup="true" aria-expanded="false" aria-controls="ws-mega-panel">Meeting Rooms</a></div>
+        <div class="ws-nav-item"><a class="ws-nav-link" href="../book/" aria-current="page">Seat Picker</a></div>
+        <div class="ws-nav-item"><a class="ws-nav-link" href="../bookstore/">Bookstore</a></div>
+        <div class="ws-nav-item"><a class="ws-nav-link" href="../location/">Location</a></div>
       </nav>
 
       <div class="ws-header-actions">
+        <a class="ws-portal-link" href="../portal/">Member Portal</a>
         <a class="ws-parent-link" href="../../../">Accel Analysis &#8599;</a>
         <a class="aa-btn aa-btn-solid-dark ws-header-cta" href="https://bookings.cloud.microsoft/book/HiCoworkingTour@NETORGFT15328873.onmicrosoft.com/?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer">Schedule a Tour</a>
       </div>
@@ -45,23 +51,34 @@
     </div>
   </header>
 
+  <div id="ws-mega-panel" class="ws-mega-panel" aria-hidden="true">
+    <div class="aa-container" id="ws-mega-inner"></div>
+  </div>
+
   <div id="ws-mobile-menu" class="ws-mobile-menu" hidden>
     <div class="ws-mobile-links">
       <a href="../">Home</a>
-      <a href="../spaces/">Spaces</a><a href="../memberships/">Memberships</a><a href="../meetings/">Meeting Rooms</a><a href="../book/" aria-current="page">Seat Picker</a><a href="../location/">Location</a>
+      <a href="../spaces/">Spaces</a>
+      <a href="../memberships/">Memberships</a>
+      <a href="../meetings/">Meeting Rooms</a>
+      <a href="../book/" aria-current="page">Seat Picker</a>
+      <a href="../bookstore/">Bookstore</a>
+      <a href="../location/">Location</a>
+      <a href="../portal/">Member Portal</a>
       <a href="../../../">Accel Analysis &#8599;</a>
     </div>
     <div class="ws-mobile-actions">
       <a class="aa-btn aa-btn-solid-dark" href="https://bookings.cloud.microsoft/book/HiCoworkingTour@NETORGFT15328873.onmicrosoft.com/?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer">Schedule a Tour</a>
-      <a class="aa-btn aa-btn-hairline-dark" href="https://hi-coworking.com/book" target="_blank" rel="noopener noreferrer">Book a Desk</a>
+      <a class="aa-btn aa-btn-hairline-dark" href="../book/">Book a Desk</a>
     </div>
   </div>
 
   <main id="main-content">
-    <section class="ws-page-hero aa-on-dark">
+    <section class="ws-page-hero ws-page-hero-photo aa-on-dark">
+      <div class="ws-hero-media" aria-hidden="true"><img src="../assets/ws-private-offices.jpg" alt=""></div>
       <div class="aa-container">
         <h1>Pick your seat.</h1>
-        <p class="ws-page-lead">Select a seat or room on the building floor plan to see what it includes and what it costs, then continue to booking.</p>
+        <p class="ws-page-lead">Select a seat or room on the building floor plan, choose your pass, date, and arrival time, and reserve it in a few steps.</p>
         
       </div>
     </section>
@@ -100,7 +117,7 @@
               <div class="ws-ledger ws-seat-rates" id="ws-seat-rates"></div>
               <p class="ws-seat-note" id="ws-seat-note" hidden></p>
               <div class="ws-detail-cta">
-                <a class="aa-btn aa-btn-solid-dark" id="ws-seat-book" href="https://hi-coworking.com/book" target="_blank" rel="noopener noreferrer">Book this seat <span aria-hidden="true">&rarr;</span></a>
+                <button class="aa-btn aa-btn-solid-dark" type="button" id="ws-seat-book">Reserve this seat <span aria-hidden="true">&rarr;</span></button>
               </div>
             </div>
 
@@ -114,6 +131,99 @@
               <button type="button" role="listitem" data-seat="private-office"><span>D7</span>Private office</button>
               <button type="button" role="listitem" data-seat="mode-conference"><span>Conf</span>Conference room</button>
             </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="ws-band ws-band-white ws-booking-band" id="reserve" aria-labelledby="reserve-heading">
+      <div class="aa-container">
+        <div class="ws-section-head">
+          <div>
+            <h2 id="reserve-heading" class="ws-section-title">Reserve your seat.</h2>
+          </div>
+          <p class="ws-section-lead">Choose a pass, pick a date and arrival time, and review your reservation before you confirm.</p>
+        </div>
+
+        <ol class="ws-steps" id="ws-steps" aria-label="Reservation steps">
+          <li data-step="seat" class="is-current"><span>Seat</span></li>
+          <li data-step="pass"><span>Pass</span></li>
+          <li data-step="when"><span>Date &amp; time</span></li>
+          <li data-step="details"><span>Your details</span></li>
+          <li data-step="done"><span>Confirmation</span></li>
+        </ol>
+
+        <div class="ws-booking" id="ws-booking">
+          <div class="ws-booking-main">
+            <div class="ws-booking-empty" id="ws-booking-empty">
+              <h3>Start by choosing a seat.</h3>
+              <p>Select D1&ndash;D7 or the conference room on the floor plan above, or choose one here.</p>
+              <div class="ws-choice-grid" id="ws-booking-seat-choices"></div>
+            </div>
+
+            <div class="ws-booking-step" id="ws-step-pass" hidden>
+              <h3 id="ws-pass-heading">Choose your pass.</h3>
+              <p class="ws-booking-sub" id="ws-pass-seat"></p>
+              <div class="ws-choice-grid" id="ws-pass-options" role="radiogroup" aria-labelledby="ws-pass-heading"></div>
+              <div class="ws-field ws-field-narrow" id="ws-hours-field" hidden>
+                <label for="ws-hours">Hours</label>
+                <select id="ws-hours"></select>
+              </div>
+              <fieldset class="ws-field" id="ws-member-field">
+                <legend>Membership</legend>
+                <div class="ws-choice-row" id="ws-member-options"></div>
+              </fieldset>
+            </div>
+
+            <div class="ws-booking-step" id="ws-step-when" hidden>
+              <h3>Choose a date and arrival time.</h3>
+              <p class="ws-booking-sub">Open Monday&ndash;Friday, 8 AM&ndash;5 PM. Conference room evenings and Saturdays are available by request.</p>
+              <div class="ws-field">
+                <span class="ws-field-label" id="ws-date-label">Date</span>
+                <div class="ws-date-row" id="ws-date-options" role="radiogroup" aria-labelledby="ws-date-label"></div>
+              </div>
+              <div class="ws-field ws-field-narrow">
+                <label for="ws-arrival">Arrival time</label>
+                <select id="ws-arrival"></select>
+              </div>
+            </div>
+
+            <div class="ws-booking-step" id="ws-step-details" hidden>
+              <h3>Your details.</h3>
+              <form id="ws-details-form" novalidate>
+                <div class="ws-form-grid">
+                  <div class="ws-field"><label for="ws-name">Full name</label><input id="ws-name" name="name" type="text" autocomplete="name" required></div>
+                  <div class="ws-field"><label for="ws-email">Email</label><input id="ws-email" name="email" type="email" autocomplete="email" required></div>
+                  <div class="ws-field"><label for="ws-phone">Phone</label><input id="ws-phone" name="phone" type="tel" autocomplete="tel" required></div>
+                  <div class="ws-field ws-field-wide"><label for="ws-notes">Notes for your visit (optional)</label><textarea id="ws-notes" name="notes" rows="3"></textarea></div>
+                </div>
+                <p class="ws-form-error" id="ws-details-error" role="alert" hidden>Please add your name, a valid email, and a phone number.</p>
+              </form>
+            </div>
+
+            <div class="ws-booking-step ws-booking-done" id="ws-step-done" hidden tabindex="-1">
+              <h3 id="ws-done-heading">Your reservation is confirmed.</h3>
+              <p class="ws-booking-sub" id="ws-done-sub"></p>
+              <div class="ws-ledger" id="ws-done-summary"></div>
+              <p class="ws-booking-ref">Confirmation <strong id="ws-done-ref"></strong></p>
+              <div class="ws-detail-cta">
+                <a class="aa-btn aa-btn-solid-dark" href="../portal/">View in Member Portal <span aria-hidden="true">&rarr;</span></a>
+                <button class="aa-btn aa-btn-hairline-dark" type="button" id="ws-book-another">Book another seat</button>
+              </div>
+            </div>
+
+            <div class="ws-booking-nav" id="ws-booking-nav" hidden>
+              <button class="aa-btn aa-btn-hairline-dark" type="button" id="ws-back">Back</button>
+              <button class="aa-btn aa-btn-solid-dark" type="button" id="ws-next">Continue <span aria-hidden="true">&rarr;</span></button>
+            </div>
+          </div>
+
+          <aside class="ws-summary" id="ws-summary" aria-labelledby="ws-summary-heading" aria-live="polite">
+            <h3 id="ws-summary-heading">Your reservation</h3>
+            <div class="ws-ledger" id="ws-summary-lines"></div>
+            <div class="ws-summary-total"><span>Total</span><strong id="ws-summary-total">&mdash;</strong></div>
+            <p class="ws-summary-note" id="ws-summary-note"></p>
           </aside>
         </div>
       </div>
@@ -144,7 +254,7 @@
             </span>
             <span class="ws-brand-wordmark">Accel Workspace</span>
           </a>
-          <p class="ws-footer-note">An intentionally intimate micro-coworking workspace in Carrollton, Virginia, part of the Accel Analysis ecosystem.</p>
+          <p class="ws-footer-note">An intentionally intimate micro-coworking workspace in Carrollton, Virginia, part of the Accel Analysis family.</p>
         </div>
 
         <div class="ws-footer-col">
@@ -154,27 +264,29 @@
             <li><a href="../memberships/">Memberships</a></li>
             <li><a href="../meetings/">Meeting Rooms</a></li>
             <li><a href="../book/">Seat Picker</a></li>
+            <li><a href="../bookstore/">Bookstore</a></li>
             <li><a href="../location/">Location &amp; Visit</a></li>
+            <li><a href="../portal/">Member Portal</a></li>
           </ul>
         </div>
 
         <div class="ws-footer-col">
           <h4>Book</h4>
           <ul>
-            <li><a href="https://hi-coworking.com/book" target="_blank" rel="noopener noreferrer">Book a desk</a></li>
-            <li><a href="https://hi-coworking.com/book?resource=mode-conference" target="_blank" rel="noopener noreferrer">Book for meetings</a></li>
-            <li><a href="https://hi-coworking.com/pricing" target="_blank" rel="noopener noreferrer">Join a membership</a></li>
+            <li><a href="../book/">Book a desk</a></li>
+            <li><a href="../book/?seat=mode-conference">Book for meetings</a></li>
+            <li><a href="../memberships/#membership-inquiry">Join a membership</a></li>
             <li><a href="https://bookings.cloud.microsoft/book/HiCoworkingTour@NETORGFT15328873.onmicrosoft.com/?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer">Schedule a tour</a></li>
           </ul>
         </div>
 
         <div class="ws-footer-col">
-          <h4>Accel Ecosystem</h4>
+          <h4>Accel family</h4>
           <ul>
             <li><a href="../../../">Accel Analysis</a></li>
+            <li><a href="https://displays.accelanalysis.com" target="_blank" rel="noopener noreferrer">Accel DigitalDisplays</a></li>
             <li><a href="https://rfx.accelanalysis.com" target="_blank" rel="noopener noreferrer">Accel Marketplace</a></li>
             <li><a href="../">Accel Workspace</a></li>
-            <li><a href="https://displays.accelanalysis.com" target="_blank" rel="noopener noreferrer">Accel DigitalDisplays</a></li>
           </ul>
         </div>
 
@@ -184,7 +296,8 @@
             <li><span>15373 Carrollton Blvd</span></li>
             <li><span>Carrollton, VA 23314</span></li>
             <li><span>Mon&ndash;Fri, 8 AM&ndash;5 PM</span></li>
-            <li><a href="tel:+17572360651">757-236-0651</a></li>
+            <li><a href="tel:+17572360651">(757) 236-0651</a></li>
+            <li><a href="mailto:hello@accelanalysis.com">hello@accelanalysis.com</a></li>
           </ul>
         </div>
       </div>

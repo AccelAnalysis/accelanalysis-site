@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en" data-brand="workspace">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Member Portal | Accel Workspace</title>
+  <meta name="description" content="Your Accel Workspace membership, reservations, and door access.">
+  <meta name="theme-color" content="#070B14">
+  <link rel="icon" type="image/png" href="../../../assets/brand/accel-workspace-a.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../../assets/accel-tokens.css">
+  <link rel="stylesheet" href="../workspace.css">
+</head>
+<body class="ws-inner ws-portal-body">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header id="ws-header" class="ws-header ws-header-solid" role="banner" data-hero="light">
+    <div class="aa-container ws-header-inner">
+      <a class="ws-brand" href="../" aria-label="Accel Workspace Home">
+        <span class="ws-brand-mark-pad">
+          <img src="../../../assets/brand/accel-workspace-a.png" alt="" width="30" height="30" class="ws-brand-mark">
+        </span>
+        <span class="ws-brand-wordmark">Accel Workspace</span>
+      </a>
+
+      <nav class="ws-nav" aria-label="Primary">
+        <div class="ws-nav-item" data-mega="spaces"><a class="ws-nav-link" href="../spaces/" aria-haspopup="true" aria-expanded="false" aria-controls="ws-mega-panel">Spaces</a></div>
+        <div class="ws-nav-item" data-mega="memberships"><a class="ws-nav-link" href="../memberships/" aria-haspopup="true" aria-expanded="false" aria-controls="ws-mega-panel">Memberships</a></div>
+        <div class="ws-nav-item" data-mega="meetings"><a class="ws-nav-link" href="../meetings/" aria-haspopup="true" aria-expanded="false" aria-controls="ws-mega-panel">Meeting Rooms</a></div>
+        <div class="ws-nav-item"><a class="ws-nav-link" href="../book/">Seat Picker</a></div>
+        <div class="ws-nav-item"><a class="ws-nav-link" href="../bookstore/">Bookstore</a></div>
+        <div class="ws-nav-item"><a class="ws-nav-link" href="../location/">Location</a></div>
+      </nav>
+
+      <div class="ws-header-actions">
+        <a class="ws-portal-link" href="../portal/" aria-current="page">Member Portal</a>
+        <a class="ws-parent-link" href="../../../">Accel Analysis &#8599;</a>
+        <a class="aa-btn aa-btn-solid-dark ws-header-cta" href="https://bookings.cloud.microsoft/book/HiCoworkingTour@NETORGFT15328873.onmicrosoft.com/?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer">Schedule a Tour</a>
+      </div>
+
+      <button id="ws-menu-toggle" class="ws-menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="ws-mobile-menu">
+        <svg width="18" height="14" viewBox="0 0 18 14" fill="none" aria-hidden="true">
+          <line x1="0" y1="1" x2="18" y2="1" stroke="currentColor" stroke-width="1.5"/>
+          <line x1="0" y1="7" x2="18" y2="7" stroke="currentColor" stroke-width="1.5"/>
+          <line x1="0" y1="13" x2="18" y2="13" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <div id="ws-mega-panel" class="ws-mega-panel" aria-hidden="true">
+    <div class="aa-container" id="ws-mega-inner"></div>
+  </div>
+
+  <div id="ws-mobile-menu" class="ws-mobile-menu" hidden>
+    <div class="ws-mobile-links">
+      <a href="../">Home</a>
+      <a href="../spaces/">Spaces</a>
+      <a href="../memberships/">Memberships</a>
+      <a href="../meetings/">Meeting Rooms</a>
+      <a href="../book/">Seat Picker</a>
+      <a href="../bookstore/">Bookstore</a>
+      <a href="../location/">Location</a>
+      <a href="../portal/" aria-current="page">Member Portal</a>
+      <a href="../../../">Accel Analysis &#8599;</a>
+    </div>
+    <div class="ws-mobile-actions">
+      <a class="aa-btn aa-btn-solid-dark" href="https://bookings.cloud.microsoft/book/HiCoworkingTour@NETORGFT15328873.onmicrosoft.com/?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer">Schedule a Tour</a>
+      <a class="aa-btn aa-btn-hairline-dark" href="../book/">Book a Desk</a>
+    </div>
+  </div>
+
+  <main id="main-content" class="ws-portal">
+    <div class="aa-container">
+      <div class="ws-portal-head">
+        <div>
+          <h1>Welcome back, Jordan.</h1>
+          <p class="ws-portal-sub">Your space at Accel Workspace, 15373 Carrollton Blvd, Carrollton.</p>
+        </div>
+        <div class="ws-portal-head-actions">
+          <a class="aa-btn aa-btn-solid-dark" href="../book/">Book Another Seat <span aria-hidden="true">&rarr;</span></a>
+        </div>
+      </div>
+
+      <nav class="ws-portal-tabs" aria-label="Member portal sections">
+        <button type="button" class="ws-tab is-active" data-tab="overview" role="tab" aria-selected="true">Overview</button>
+        <button type="button" class="ws-tab" data-tab="reservations" role="tab" aria-selected="false" tabindex="-1">Reservations</button>
+        <button type="button" class="ws-tab" data-tab="billing" role="tab" aria-selected="false" tabindex="-1">Billing</button>
+        <button type="button" class="ws-tab" data-tab="profile" role="tab" aria-selected="false" tabindex="-1">Profile</button>
+      </nav>
+
+      <div class="ws-panel" data-panel="overview">
+        <div class="ws-portal-grid">
+          <section class="ws-portal-block ws-portal-membership" aria-labelledby="pm-heading">
+            <h2 id="pm-heading">Coworking Member</h2>
+            <p class="ws-portal-status">Active membership &middot; renews monthly</p>
+            <div class="ws-portal-meters">
+              <div>
+                <span class="ws-meter-val">12.5 <small>of 20</small></span>
+                <span class="ws-meter-lbl">Desk hours remaining this month</span>
+                <span class="ws-meter-bar" aria-hidden="true"><span style="width:62.5%"></span></span>
+              </div>
+              <div>
+                <span class="ws-meter-val">3 <small>of 4</small></span>
+                <span class="ws-meter-lbl">Meeting room hours remaining</span>
+                <span class="ws-meter-bar" aria-hidden="true"><span style="width:75%"></span></span>
+              </div>
+            </div>
+            <div class="ws-ledger">
+              <div class="ws-ledger-row"><span class="ws-ledger-key">Member savings</span><span class="ws-ledger-val">20% off desks, 10% off meeting space</span></div>
+              <div class="ws-ledger-row"><span class="ws-ledger-key">Booking window</span><span class="ws-ledger-val">Up to 30 days ahead</span></div>
+              <div class="ws-ledger-row"><span class="ws-ledger-key">Next renewal</span><span class="ws-ledger-val">January 1, 2027 &middot; $159</span></div>
+            </div>
+            <a class="aa-link ws-portal-link-row" href="../memberships/">Compare plans <span class="arrow" aria-hidden="true">&rarr;</span></a>
+          </section>
+
+          <section class="ws-portal-block ws-portal-pass" aria-labelledby="pass-heading">
+            <h2 id="pass-heading">Door access</h2>
+            <p class="ws-portal-status">Front door &middot; valid today, 8 AM&ndash;5 PM</p>
+            <div class="ws-pass" id="ws-pass" hidden>
+              <span class="ws-pass-code" id="ws-pass-code">4 8 2 7 1 5</span>
+              <span class="ws-pass-hint">Enter this code on the keypad at the front door.</span>
+            </div>
+            <button type="button" class="aa-btn aa-btn-solid-dark ws-pass-btn" id="ws-pass-toggle" aria-expanded="false" aria-controls="ws-pass">Show door pass</button>
+          </section>
+
+          <section class="ws-portal-block ws-portal-upcoming" aria-labelledby="up-heading">
+            <div class="ws-portal-block-head">
+              <h2 id="up-heading">Upcoming reservations</h2>
+              <a class="aa-link" href="../book/">Book another seat <span class="arrow" aria-hidden="true">&rarr;</span></a>
+            </div>
+            <ul class="ws-res-list" id="ws-res-list">
+              <li class="ws-res">
+                <div class="ws-res-date"><span>Mon</span><strong>28</strong><span>Dec</span></div>
+                <div class="ws-res-body"><h3>D4 &middot; Window sit-stand seat</h3><p>Full day &middot; 8 AM&ndash;5 PM</p></div>
+                <div class="ws-res-actions"><button type="button" class="aa-link ws-res-cancel">Cancel</button></div>
+              </li>
+              <li class="ws-res">
+                <div class="ws-res-date"><span>Tue</span><strong>29</strong><span>Dec</span></div>
+                <div class="ws-res-body"><h3>Conference room</h3><p>Weekday block &middot; 9 AM&ndash;1 PM</p></div>
+                <div class="ws-res-actions"><button type="button" class="aa-link ws-res-cancel">Cancel</button></div>
+              </li>
+              <li class="ws-res">
+                <div class="ws-res-date"><span>Thu</span><strong>31</strong><span>Dec</span></div>
+                <div class="ws-res-body"><h3>D7 &middot; Private office</h3><p>2 hours &middot; 10 AM&ndash;12 PM</p></div>
+                <div class="ws-res-actions"><button type="button" class="aa-link ws-res-cancel">Cancel</button></div>
+              </li>
+            </ul>
+            <p class="ws-res-empty" id="ws-res-empty" hidden>No upcoming reservations. <a class="aa-link" href="../book/">Book a seat <span class="arrow" aria-hidden="true">&rarr;</span></a></p>
+          </section>
+        </div>
+      </div>
+
+      <div class="ws-panel" data-panel="reservations" hidden>
+        <div class="ws-portal-block">
+          <div class="ws-portal-block-head">
+            <h2>Reservations</h2>
+            <a class="aa-btn aa-btn-solid-dark" href="../book/">Book Another Seat <span aria-hidden="true">&rarr;</span></a>
+          </div>
+          <div class="ws-table-wrap">
+            <table class="ws-table">
+              <thead><tr><th scope="col">Date</th><th scope="col">Space</th><th scope="col">Pass</th><th scope="col">Status</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Mon, Dec 28</th><td>D4 &middot; Window sit-stand seat</td><td>Full day</td><td>Confirmed</td></tr>
+                <tr><th scope="row">Tue, Dec 29</th><td>Conference room</td><td>Weekday block</td><td>Confirmed</td></tr>
+                <tr><th scope="row">Thu, Dec 31</th><td>D7 &middot; Private office</td><td>2 hours</td><td>Confirmed</td></tr>
+                <tr><th scope="row">Fri, Dec 18</th><td>D2 &middot; Basic seat</td><td>Half day, morning</td><td>Completed</td></tr>
+                <tr><th scope="row">Wed, Dec 16</th><td>D5 &middot; Equipped seat</td><td>Full day</td><td>Completed</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="ws-panel" data-panel="billing" hidden>
+        <div class="ws-portal-grid ws-portal-grid-2">
+          <section class="ws-portal-block">
+            <h2>Billing</h2>
+            <div class="ws-ledger">
+              <div class="ws-ledger-row"><span class="ws-ledger-key">Plan</span><span class="ws-ledger-val">Coworking Member &middot; $159/mo</span></div>
+              <div class="ws-ledger-row"><span class="ws-ledger-key">Payment method</span><span class="ws-ledger-val">Visa ending 4242</span></div>
+              <div class="ws-ledger-row"><span class="ws-ledger-key">Next renewal</span><span class="ws-ledger-val">January 1, 2027</span></div>
+            </div>
+            <div class="ws-detail-cta"><button type="button" class="aa-btn aa-btn-solid-dark" id="ws-billing-manage">Manage billing</button></div>
+            <p class="ws-portal-status" id="ws-billing-msg" role="status" hidden>To update your card or download invoices, call (757) 236-0651 or email hello@accelanalysis.com.</p>
+          </section>
+          <section class="ws-portal-block">
+            <h2>Invoices</h2>
+            <div class="ws-ledger">
+              <div class="ws-ledger-row"><span class="ws-ledger-key">Dec 1, 2026</span><span class="ws-ledger-val">$159.00 &middot; Paid</span></div>
+              <div class="ws-ledger-row"><span class="ws-ledger-key">Nov 1, 2026</span><span class="ws-ledger-val">$159.00 &middot; Paid</span></div>
+              <div class="ws-ledger-row"><span class="ws-ledger-key">Oct 1, 2026</span><span class="ws-ledger-val">$159.00 &middot; Paid</span></div>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <div class="ws-panel" data-panel="profile" hidden>
+        <div class="ws-portal-block ws-portal-profile">
+          <h2>Profile</h2>
+          <form class="ws-form" id="ws-profile-form">
+            <div class="ws-form-grid">
+              <div class="ws-field"><label for="pf-name">Full name</label><input id="pf-name" name="name" type="text" value="Jordan Ellis" autocomplete="name"></div>
+              <div class="ws-field"><label for="pf-email">Email</label><input id="pf-email" name="email" type="email" value="jordan@example.com" autocomplete="email"></div>
+              <div class="ws-field"><label for="pf-phone">Phone</label><input id="pf-phone" name="phone" type="tel" value="(757) 555-0148" autocomplete="tel"></div>
+              <div class="ws-field"><label for="pf-company">Company (optional)</label><input id="pf-company" name="company" type="text" value=""></div>
+            </div>
+            <div class="ws-form-actions"><button class="aa-btn aa-btn-solid-dark" type="submit">Save profile</button><span class="ws-portal-status" id="ws-profile-msg" role="status"></span></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+
+
+  <footer class="ws-footer aa-on-dark" role="contentinfo">
+    <div class="aa-container">
+      <div class="ws-footer-grid">
+        <div>
+          <a class="ws-brand" href="../">
+            <span class="ws-brand-mark-pad">
+              <img src="../../../assets/brand/accel-workspace-a.png" alt="" width="30" height="30" class="ws-brand-mark">
+            </span>
+            <span class="ws-brand-wordmark">Accel Workspace</span>
+          </a>
+          <p class="ws-footer-note">An intentionally intimate micro-coworking workspace in Carrollton, Virginia, part of the Accel Analysis family.</p>
+        </div>
+
+        <div class="ws-footer-col">
+          <h4>Workspace</h4>
+          <ul>
+            <li><a href="../spaces/">Spaces</a></li>
+            <li><a href="../memberships/">Memberships</a></li>
+            <li><a href="../meetings/">Meeting Rooms</a></li>
+            <li><a href="../book/">Seat Picker</a></li>
+            <li><a href="../bookstore/">Bookstore</a></li>
+            <li><a href="../location/">Location &amp; Visit</a></li>
+            <li><a href="../portal/">Member Portal</a></li>
+          </ul>
+        </div>
+
+        <div class="ws-footer-col">
+          <h4>Book</h4>
+          <ul>
+            <li><a href="../book/">Book a desk</a></li>
+            <li><a href="../book/?seat=mode-conference">Book for meetings</a></li>
+            <li><a href="../memberships/#membership-inquiry">Join a membership</a></li>
+            <li><a href="https://bookings.cloud.microsoft/book/HiCoworkingTour@NETORGFT15328873.onmicrosoft.com/?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer">Schedule a tour</a></li>
+          </ul>
+        </div>
+
+        <div class="ws-footer-col">
+          <h4>Accel family</h4>
+          <ul>
+            <li><a href="../../../">Accel Analysis</a></li>
+            <li><a href="https://displays.accelanalysis.com" target="_blank" rel="noopener noreferrer">Accel DigitalDisplays</a></li>
+            <li><a href="https://rfx.accelanalysis.com" target="_blank" rel="noopener noreferrer">Accel Marketplace</a></li>
+            <li><a href="../">Accel Workspace</a></li>
+          </ul>
+        </div>
+
+        <div class="ws-footer-col">
+          <h4>Visit</h4>
+          <ul>
+            <li><span>15373 Carrollton Blvd</span></li>
+            <li><span>Carrollton, VA 23314</span></li>
+            <li><span>Mon&ndash;Fri, 8 AM&ndash;5 PM</span></li>
+            <li><a href="tel:+17572360651">(757) 236-0651</a></li>
+            <li><a href="mailto:hello@accelanalysis.com">hello@accelanalysis.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="ws-footer-bottom">
+        <span>&copy; 2026 Accel Analysis, LLC. All rights reserved.</span>
+        <span>15373 Carrollton Blvd, Carrollton, VA 23314</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../workspace.js"></script>
+  <script src="../portal.js"></script>
+</body>
+</html>
