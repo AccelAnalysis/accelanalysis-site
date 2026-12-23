@@ -1,6 +1,24 @@
 @import url('./accel-tokens.css');
 
-:root {
+:root,
+[data-brand="analysis"] {
+  /* Accel Analysis A-Mark DNA (measured directly from unmodified official mark)
+     Stops: Highlight #03C9FD | Core Mid #016DF0 | Fold Shadow #011882
+     Geometry: Exact 1:2 outer-leg fold pitch = 26.5deg from vertical (63.5deg from horizontal) */
+  --aa-mark-highlight: #03C9FD;
+  --aa-mark-mid: #016DF0;
+  --aa-mark-shadow: #011882;
+  --aa-mark-gradient: linear-gradient(90deg, #016DF0 0%, #03C9FD 100%);
+  --aa-fold-angle: 26.5deg;
+  --aa-fold-slope: 63.5deg;
+
+  /* WCAG AA-verified logo-derived accents for Accel Analysis
+     #0162DA: 5.58:1 on White, 5.12:1 on Warm Stone (exact 213deg A-mark sapphire hue)
+     #2BB8FF: 8.81:1 on Obsidian, 8.10:1 on Charcoal (midpoint of A-mark #016DF0 -> #03C9FD ribbon) */
+  --aa-accent: #0162DA;
+  --aa-accent-on-dark: #2BB8FF;
+  --aa-accent-soft: rgba(1, 109, 240, 0.16);
+
   /* Legacy aliases mapped to Direction A shared tokens (accel-tokens.css) */
   --obsidian: var(--aa-obsidian);
   --charcoal: var(--aa-charcoal);
@@ -247,6 +265,9 @@ input:focus-visible {
 
 /* Minimalist Agency Buttons (NO chunky blue rectangles) */
 .btn {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -260,9 +281,25 @@ input:focus-visible {
   text-decoration: none;
   border: 1px solid transparent;
   cursor: pointer;
-  transition: background-color 200ms var(--ease), color 200ms var(--ease), border-color 200ms var(--ease);
+  transition: background-color 240ms var(--ease), color 240ms var(--ease), border-color 240ms var(--ease);
   line-height: 1.25;
   text-align: center;
+}
+
+/* Exact 26.5deg A-mark fold-angle wipe on hover */
+.btn::before {
+  content: '';
+  position: absolute;
+  inset: -2px -28px;
+  z-index: -1;
+  background: var(--btn-wipe, var(--aa-mark-mid));
+  transform: translateX(-106%) skewX(calc(-1 * var(--aa-fold-angle)));
+  transition: transform 340ms var(--ease);
+  pointer-events: none;
+}
+.btn:hover::before,
+.btn:focus-visible::before {
+  transform: translateX(0%) skewX(calc(-1 * var(--aa-fold-angle)));
 }
 
 .btn-header {
@@ -272,67 +309,67 @@ input:focus-visible {
 }
 
 .btn-solid-light {
+  --btn-wipe: var(--aa-mark-mid);
   background: var(--white);
   color: var(--obsidian);
   border-color: var(--white);
 }
 .btn-solid-light:hover {
-  background: var(--cobalt);
-  border-color: var(--cobalt);
+  border-color: var(--aa-mark-mid);
   color: var(--white);
 }
 
 .btn-solid-dark {
+  --btn-wipe: var(--aa-mark-mid);
   background: var(--obsidian);
   color: var(--white);
   border-color: var(--obsidian);
 }
 .btn-solid-dark:hover {
-  background: var(--cobalt);
-  border-color: var(--cobalt);
+  border-color: var(--aa-mark-mid);
   color: var(--white);
 }
 
 .btn-hairline-light {
+  --btn-wipe: var(--white);
   background: transparent;
   color: var(--white);
   border-color: rgba(255, 255, 255, 0.36);
 }
 .btn-hairline-light:hover {
-  background: var(--white);
   color: var(--obsidian);
   border-color: var(--white);
 }
 
 .btn-hairline-dark {
+  --btn-wipe: var(--obsidian);
   background: transparent;
   color: var(--ink);
   border-color: rgba(10, 15, 26, 0.28);
 }
 .btn-hairline-dark:hover {
-  background: var(--obsidian);
   color: var(--white);
   border-color: var(--obsidian);
 }
 
 .site-header.is-transparent .btn-header-adaptive {
+  --btn-wipe: var(--white);
   background: transparent;
   color: var(--white);
   border-color: rgba(255, 255, 255, 0.42);
 }
 .site-header.is-transparent .btn-header-adaptive:hover {
-  background: var(--white);
   color: var(--obsidian);
   border-color: var(--white);
 }
 .site-header:not(.is-transparent) .btn-header-adaptive {
+  --btn-wipe: var(--aa-mark-mid);
   background: var(--obsidian);
   color: var(--white);
   border-color: var(--obsidian);
 }
 .site-header:not(.is-transparent) .btn-header-adaptive:hover {
-  background: var(--cobalt);
-  border-color: var(--cobalt);
+  border-color: var(--aa-mark-mid);
 }
 
 /* Editorial Text Link with Kinetic Arrow */
@@ -358,9 +395,12 @@ input:focus-visible {
 
 .band-dark .editorial-link {
   color: var(--white);
-  border-bottom-color: var(--cobalt);
+  border-bottom-color: var(--aa-accent-on-dark);
 }
-.band-dark .editorial-link:hover { color: #7EA6FF; }
+.band-dark .editorial-link:hover {
+  color: var(--aa-accent-on-dark);
+  border-bottom-color: var(--aa-mark-highlight);
+}
 
 /* Calm Full-Width Desktop Mega-Menu */
 .mega-panel {
@@ -529,14 +569,30 @@ input:focus-visible {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, rgba(7, 11, 20, 0.90) 0%, rgba(7, 11, 20, 0.56) 54%, rgba(7, 11, 20, 0.24) 100%),
+    linear-gradient(calc(90deg + var(--aa-fold-angle)), rgba(7, 11, 20, 0.91) 0%, rgba(7, 11, 20, 0.56) 54%, rgba(1, 24, 130, 0.26) 100%),
     linear-gradient(180deg, rgba(7, 11, 20, 0.30) 0%, rgba(7, 11, 20, 0.78) 100%);
+}
+
+/* Subtle 26.5deg architectural fold hairline along the hero's right plane */
+.hero-carousel::after {
+  content: "";
+  position: absolute;
+  top: -12%;
+  right: 12%;
+  width: 1px;
+  height: 132%;
+  background: linear-gradient(180deg, transparent 0%, rgba(3, 201, 253, 0.16) 35%, rgba(1, 109, 240, 0.14) 70%, transparent 100%);
+  transform: rotate(var(--aa-fold-angle));
+  transform-origin: top center;
+  pointer-events: none;
+  z-index: 1;
 }
 
 .hero-stage {
   position: relative;
   z-index: 2;
-  padding: 110px 0 68px;
+  padding-top: 110px;
+  padding-bottom: 68px;
 }
 
 .hero-copy-wrap {
@@ -620,7 +676,7 @@ input:focus-visible {
 .slide-progress-fill {
   height: 100%;
   width: 0%;
-  background: var(--cobalt);
+  background: var(--aa-mark-gradient);
 }
 
 .hero-tab.is-active .slide-progress-fill {
@@ -638,10 +694,42 @@ input:focus-visible {
 
 /* Interior Page Hero */
 .page-hero {
+  position: relative;
+  overflow: hidden;
   background: var(--obsidian);
   color: var(--white);
   padding: 152px 0 84px;
   border-bottom: 1px solid var(--charcoal-line);
+}
+.page-hero > .container {
+  position: relative;
+  z-index: 1;
+}
+/* Cropped architectural A-mark watermark on interior dark headers */
+.page-hero::before {
+  content: '';
+  position: absolute;
+  right: -3%;
+  top: -18%;
+  width: min(560px, 48vw);
+  aspect-ratio: 1308 / 1202;
+  background: url('./brand/a-mark-architecture.svg') no-repeat center / contain;
+  pointer-events: none;
+  z-index: 0;
+}
+/* Subtle 26.5deg architectural fold hairline echoing A-mark outer leg */
+.page-hero::after {
+  content: '';
+  position: absolute;
+  top: -20%;
+  right: 26%;
+  width: 1px;
+  height: 155%;
+  background: linear-gradient(180deg, transparent 0%, rgba(3, 201, 253, 0.14) 45%, transparent 100%);
+  transform: rotate(var(--aa-fold-angle));
+  transform-origin: top center;
+  pointer-events: none;
+  z-index: 0;
 }
 
 .page-hero h1 {
@@ -799,10 +887,10 @@ input:focus-visible {
   cursor: pointer;
 }
 
-.cbi-result-btn:hover { background: rgba(20, 89, 255, 0.22); }
+.cbi-result-btn:hover { background: rgba(1, 109, 240, 0.22); }
 .cbi-result-rank {
   font-variant-numeric: tabular-nums;
-  color: #6E9BFF;
+  color: var(--aa-accent-on-dark);
   font-weight: 600;
   margin-left: 12px;
   flex-shrink: 0;
@@ -833,7 +921,7 @@ input:focus-visible {
 
 .cbi-quick-btn:hover,
 .cbi-quick-btn.is-active {
-  color: #7EA6FF;
+  color: var(--aa-accent-on-dark);
   border-bottom-color: var(--cobalt);
 }
 
@@ -885,7 +973,7 @@ input:focus-visible {
   font-variant-numeric: tabular-nums;
   line-height: 1.05;
 }
-.cbi-big-val.is-cobalt { color: #6E9BFF; }
+.cbi-big-val.is-cobalt { color: var(--aa-accent-on-dark); }
 .cbi-big-lbl {
   display: block;
   font-size: 0.72rem;
@@ -924,7 +1012,7 @@ input:focus-visible {
 
 .cbi-bar-fill {
   height: 100%;
-  background: var(--cobalt);
+  background: var(--aa-mark-gradient);
   width: 0%;
   transition: width 550ms var(--ease);
 }
@@ -1143,7 +1231,27 @@ input:focus-visible {
   color: var(--ink);
 }
 
-/* Closing CTA Band */
+/* Closing CTA Band — cropped right-edge A-mark architectural fold framing */
+.band-dark:has(.cta-band-inner) {
+  position: relative;
+  overflow: hidden;
+}
+.band-dark:has(.cta-band-inner) > .container {
+  position: relative;
+  z-index: 1;
+}
+.band-dark:has(.cta-band-inner)::before {
+  content: '';
+  position: absolute;
+  right: -6%;
+  bottom: -24%;
+  width: min(560px, 46vw);
+  aspect-ratio: 1308 / 1202;
+  background: url('./brand/a-mark-architecture.svg') no-repeat center / contain;
+  pointer-events: none;
+  z-index: 0;
+}
+
 .cta-band-inner {
   display: flex;
   align-items: center;
@@ -1311,14 +1419,14 @@ input:focus-visible {
   gap: 4px;
 }
 .footer-meta a { color: var(--white); text-decoration: none; }
-.footer-meta a:hover { color: #7EA6FF; }
+.footer-meta a:hover { color: var(--aa-accent-on-dark); }
 
 .footer-col h4 {
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: #7EA6FF;
+  color: var(--aa-accent-on-dark);
   margin-bottom: 16px;
 }
 .footer-col ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; }
@@ -1369,7 +1477,7 @@ input:focus-visible {
 @media (max-width: 640px) {
   .container { padding: 0 20px; }
   .hero-carousel { min-height: 86vh; }
-  .hero-stage { padding: 80px 0 48px; }
+  .hero-stage { padding-top: 80px; padding-bottom: 48px; }
   .hero-tabs { grid-template-columns: 1fr; }
   .hero-tab { padding: 14px 0; min-height: 54px; border-top: 1px solid rgba(255,255,255,0.1); }
   .slide-progress-track { right: 0; }
