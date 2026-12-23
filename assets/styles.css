@@ -562,6 +562,7 @@ input:focus-visible {
   height: 100%;
   object-fit: cover;
   object-position: center;
+  filter: brightness(1.30) contrast(1.04) saturate(1.08);
 }
 
 .hero-slide::after {
@@ -569,8 +570,8 @@ input:focus-visible {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(calc(90deg + var(--aa-fold-angle)), rgba(7, 11, 20, 0.91) 0%, rgba(7, 11, 20, 0.56) 54%, rgba(1, 24, 130, 0.26) 100%),
-    linear-gradient(180deg, rgba(7, 11, 20, 0.30) 0%, rgba(7, 11, 20, 0.78) 100%);
+    linear-gradient(calc(90deg + var(--aa-fold-angle)), rgba(7, 11, 20, 0.72) 0%, rgba(7, 11, 20, 0.38) 50%, rgba(1, 24, 130, 0.14) 100%),
+    linear-gradient(180deg, rgba(7, 11, 20, 0.16) 0%, rgba(7, 11, 20, 0.56) 100%);
 }
 
 /* Subtle 26.5deg architectural fold hairline along the hero's right plane */
@@ -605,10 +606,12 @@ input:focus-visible {
   color: var(--white);
   font-size: clamp(3.15rem, 6.2vw, 5.5rem);
   margin-bottom: 24px;
+  text-shadow: 0 2px 24px rgba(7, 11, 20, 0.35);
 }
 
 .hero-stage p.hero-sub {
-  color: rgba(255, 255, 255, 0.84);
+  color: rgba(255, 255, 255, 0.90);
+  text-shadow: 0 1px 16px rgba(7, 11, 20, 0.32);
   font-size: clamp(1.0625rem, 1.45vw, 1.25rem);
   max-width: 54ch;
   margin-bottom: 36px;
@@ -1491,4 +1494,113 @@ input:focus-visible {
   .metrics-grid, .footer-grid { grid-template-columns: 1fr; }
   .hero-actions .btn, .cta-band-actions .btn, .contact-actions .btn { width: 100%; }
   .contact-item { grid-template-columns: 1fr; gap: 4px; }
+}
+
+
+/* Legal Pages (Terms & Privacy) */
+.legal-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 260px) minmax(0, 1fr);
+  gap: 56px;
+  align-items: start;
+}
+
+.legal-meta {
+  position: sticky;
+  top: 108px;
+  padding-top: 4px;
+  border-top: 1px solid var(--rule);
+}
+
+.legal-meta-row {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.legal-meta-label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+
+.legal-meta-val {
+  font-size: 0.9375rem;
+  color: var(--ink);
+}
+
+.legal-meta-val a {
+  color: var(--aa-accent-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.legal-prose {
+  max-width: 72ch;
+}
+
+.legal-section {
+  padding: 28px 0;
+  border-top: 1px solid var(--rule);
+}
+
+.legal-section:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.legal-section h2 {
+  font-size: clamp(1.5rem, 2.3vw, 1.95rem);
+  color: var(--ink);
+  margin-bottom: 14px;
+}
+
+.legal-section p {
+  color: var(--ink-soft);
+  line-height: 1.72;
+  margin-bottom: 14px;
+}
+
+.legal-section p:last-child {
+  margin-bottom: 0;
+}
+
+.legal-section ul {
+  margin: 12px 0 14px 20px;
+  color: var(--ink-soft);
+  line-height: 1.7;
+}
+
+.legal-section li {
+  margin-bottom: 8px;
+}
+
+.legal-section a {
+  color: var(--aa-accent-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.contact-legal-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.not-found-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+@media (max-width: 900px) {
+  .legal-layout {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+  .legal-meta {
+    position: static;
+  }
 }

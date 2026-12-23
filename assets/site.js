@@ -8,6 +8,7 @@
   const titleKey = body.getAttribute("data-title-key") || "title.home";
 
   function href(path) {
+    if (root === "/") return "/" + path;
     if (path === "") return root === "." ? "./" : "../";
     return root + "/" + path;
   }
@@ -185,7 +186,8 @@
               '<li><a href="' + href("industries/") + '" data-internal="1" data-i18n="nav.industries">' + t("nav.industries") + "</a></li>" +
               '<li><a href="' + href("about/") + '" data-internal="1" data-i18n="nav.about">' + t("nav.about") + "</a></li>" +
               '<li><a href="' + href("contact/") + '" data-internal="1" data-i18n="nav.contact">' + t("nav.contact") + "</a></li>" +
-              '<li><a href="https://accelanalysis.com/terms" target="_blank" rel="noopener noreferrer" data-i18n="footer.terms">' + t("footer.terms") + "</a></li>" +
+              '<li><a href="' + href("terms/") + '" data-internal="1" data-i18n="footer.terms">' + t("footer.terms") + "</a></li>" +
+              '<li><a href="' + href("privacy/") + '" data-internal="1" data-i18n="footer.privacy">' + t("footer.privacy") + "</a></li>" +
             "</ul>" +
           "</div>" +
         "</div>" +
