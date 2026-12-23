@@ -362,6 +362,10 @@ button:focus-visible {
 }
 
 /* ---- Editorial Bands ---- */
+section[id] {
+  scroll-margin-top: var(--aa-header-h);
+}
+
 .ws-band {
   padding: var(--aa-band-pad) 0;
   border-top: 1px solid var(--aa-hairline-light);
