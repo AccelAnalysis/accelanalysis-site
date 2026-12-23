@@ -602,13 +602,6 @@ input:focus-visible {
   color: var(--white);
 }
 
-.hero-tab-num {
-  font-size: 0.7rem;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  color: #6E9BFF;
-}
-
 .hero-tab-label {
   font-size: 0.875rem;
   font-weight: 600;
@@ -1203,15 +1196,6 @@ input:focus-visible {
 .step-col {
   padding-top: 24px;
   border-top: 1px solid var(--ink);
-}
-
-.step-num {
-  display: block;
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-  color: var(--cobalt);
-  margin-bottom: 12px;
 }
 
 .step-col h3 { font-size: 1.25rem; margin-bottom: 10px; }

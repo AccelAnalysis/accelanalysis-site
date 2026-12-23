@@ -449,19 +449,6 @@ section[id] {
   border-bottom-color: var(--aa-accent);
 }
 
-.ws-tab-num {
-  font-family: var(--aa-font-sans);
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  color: var(--aa-muted);
-  font-variant-numeric: tabular-nums;
-}
-
-.ws-tab.is-active .ws-tab-num {
-  color: var(--aa-accent);
-}
-
 .ws-tab-label {
   font-family: var(--aa-font-sans);
   font-size: 1rem;
@@ -711,21 +698,11 @@ section[id] {
 }
 
 .ws-principles li {
-  display: grid;
-  grid-template-columns: 44px 1fr;
-  align-items: baseline;
+  display: block;
   padding: 15px 0;
   border-bottom: 1px solid var(--aa-hairline-light);
   font-size: 0.98rem;
   color: var(--aa-ink);
-}
-
-.ws-principle-num {
-  font-size: 0.78rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  color: var(--aa-accent);
-  font-variant-numeric: tabular-nums;
 }
 
 .ws-dark-stats {

@@ -114,7 +114,7 @@ window.ACCEL_I18N = {
     "quote.1": "“Accel Analysis helped us clarify our revenue streams.”",
     "quote.2": "“We are now converting leads that we had not previously captured.”",
     "quote.3": "“They helped us see past the present and build strategy for our future.”",
-    "cta.title": "Ready to clarify your next move?",
+    "cta.title": "How can we help you?",
     "cta.desc": "Schedule a discovery conversation or benchmark your organization with our 3-element readiness assessment.",
     "cta.assess": "Take AI Readiness Assessment",
 
@@ -327,7 +327,7 @@ window.ACCEL_I18N = {
     "quote.1": "“Accel Analysis nos ayudó a clarificar nuestras fuentes de ingresos.”",
     "quote.2": "“Ahora convertimos clientes potenciales que antes no lográbamos captar.”",
     "quote.3": "“Nos ayudaron a ver más allá del presente y construir estrategia para nuestro futuro.”",
-    "cta.title": "¿Listo para definir tu próximo movimiento?",
+    "cta.title": "¿Cómo podemos ayudarle?",
     "cta.desc": "Agenda una conversación inicial o evalúa a tu organización con nuestro diagnóstico de 3 elementos.",
     "cta.assess": "Realizar Evaluación de IA",
 
@@ -534,7 +534,7 @@ window.ACCEL_I18N = {
     "quote.1": "« Accel Analysis nous a aidés à clarifier nos sources de revenus. »",
     "quote.2": "« Nous convertissons désormais des prospects que nous ne capturions pas auparavant. »",
     "quote.3": "« Ils nous ont aidés à voir au-delà du présent et à bâtir notre stratégie future. »",
-    "cta.title": "Prêt à clarifier votre prochaine décision ?",
+    "cta.title": "Comment pouvons-nous vous aider ?",
     "cta.desc": "Planifiez un entretien de découverte ou évaluez votre organisation avec notre diagnostic en 3 volets.",
     "cta.assess": "Faire l’Évaluation IA",
 
