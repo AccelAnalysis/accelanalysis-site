@@ -1095,7 +1095,7 @@ section[id] {
 .ws-picker-canvas [data-resource-id="private-office"] > rect {
   transition: stroke 0.18s var(--aa-ease);
 }
-.ws-picker-canvas [data-resource-id="mode-conference"].is-selected > rect:first-child,
+.ws-picker-canvas [data-resource-id="mode-conference"].is-selected [data-room-state] > rect,
 .ws-picker-canvas [data-resource-id="private-office"].is-selected > rect:first-child {
   stroke: var(--aa-accent);
   stroke-width: 3;

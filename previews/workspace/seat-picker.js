@@ -33,7 +33,9 @@
     }
     listButtons.forEach(function (b) { b.classList.toggle("is-selected", b.getAttribute("data-seat") === key); });
 
-    document.getElementById("ws-seat-id").textContent = s.id;
+    var idEl = document.getElementById("ws-seat-id");
+    idEl.textContent = s.id;
+    idEl.hidden = (s.id === s.name);
     document.getElementById("ws-seat-name").textContent = s.name;
     document.getElementById("ws-seat-position").textContent = s.position;
     document.getElementById("ws-seat-features").innerHTML = s.features.map(function (f) { return "<li>" + esc(f) + "</li>"; }).join("");
