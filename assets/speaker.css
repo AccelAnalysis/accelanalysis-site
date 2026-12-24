@@ -1,0 +1,182 @@
+/* Speaker & Regional Deep-Dive Request page (Direction A) */
+
+.speaker-hero { padding-bottom: 96px; }
+.speaker-hero h1 { max-width: 15ch; }
+.speaker-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+  gap: 72px;
+  align-items: end;
+}
+.speaker-hero-offer {
+  font-family: 'Instrument Serif', Georgia, serif;
+  font-style: italic;
+  font-size: clamp(1.5rem, 2.2vw, 1.9rem) !important;
+  line-height: 1.2;
+  color: var(--white) !important;
+  margin-bottom: 18px;
+  max-width: 34ch !important;
+}
+.speaker-hero .hero-actions { margin-top: 36px; }
+
+/* Transparent fee panel: hairlines only, no card */
+.speaker-price {
+  scroll-margin-top: 96px;
+  padding: 28px 0 4px;
+  border-top: 1px solid rgba(255, 255, 255, 0.55);
+  border-bottom: 1px solid var(--charcoal-line);
+}
+.speaker-price-amount {
+  font-family: 'Instrument Serif', Georgia, serif;
+  font-size: clamp(4rem, 6.4vw, 5.75rem);
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+  color: var(--white);
+  font-variant-numeric: tabular-nums;
+}
+.speaker-price-currency { font-size: 0.62em; vertical-align: 0.28em; margin-right: 2px; }
+.speaker-price-plus {
+  margin-top: 10px;
+  font-size: 1.0625rem;
+  font-weight: 500;
+  color: var(--aa-hero-sub-color, rgba(255, 255, 255, 0.9));
+}
+.speaker-price-list { margin: 28px 0 0; }
+.speaker-price-list > div {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr);
+  gap: 16px;
+  padding: 14px 0;
+  border-top: 1px solid var(--charcoal-line);
+}
+.speaker-price-list dt { font-size: 0.875rem; color: var(--charcoal-muted); }
+.speaker-price-list dd { margin: 0; font-size: 0.9375rem; font-weight: 500; color: var(--white); }
+
+/* Audience */
+.speaker-audience {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 72px;
+  align-items: start;
+}
+.speaker-audience .section-title { max-width: 14ch; }
+.speaker-audience-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 40px;
+  border-top: 1px solid var(--ink);
+}
+.speaker-audience-list li {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 1.0625rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+/* Request */
+#request { scroll-margin-top: 72px; }
+.speaker-request {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: 80px;
+  align-items: start;
+}
+.speaker-request-intro .section-title { max-width: 13ch; }
+.speaker-request-intro > p { margin-top: 20px; color: var(--slate); max-width: 44ch; }
+.speaker-fee {
+  margin-top: 40px;
+  padding-top: 24px;
+  border-top: 1px solid var(--ink);
+}
+.speaker-fee-amount {
+  font-family: 'Instrument Serif', Georgia, serif;
+  font-size: 3.25rem;
+  line-height: 1;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.speaker-fee-plus { margin-top: 6px; font-weight: 500; color: var(--ink); }
+.speaker-direct { margin-top: 32px; }
+
+.speaker-form { display: grid; gap: 24px; }
+.speaker-form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+.speaker-field { display: grid; gap: 8px; align-content: start; }
+.speaker-field label { font-size: 0.875rem; font-weight: 600; color: var(--ink); }
+.speaker-optional { font-weight: 400; color: var(--slate); }
+.speaker-field input,
+.speaker-field select,
+.speaker-field textarea {
+  width: 100%;
+  min-height: 50px;
+  padding: 12px 14px;
+  font: inherit;
+  font-size: 1rem;
+  color: var(--ink);
+  background: var(--white);
+  border: 1px solid rgba(10, 15, 26, 0.24);
+  border-radius: 0;
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+.speaker-field textarea { min-height: 128px; resize: vertical; }
+.speaker-field select {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 40px;
+  background-image: linear-gradient(45deg, transparent 50%, var(--ink) 50%), linear-gradient(135deg, var(--ink) 50%, transparent 50%);
+  background-position: calc(100% - 20px) 50%, calc(100% - 15px) 50%;
+  background-size: 5px 5px, 5px 5px;
+  background-repeat: no-repeat;
+}
+.speaker-field input:focus,
+.speaker-field select:focus,
+.speaker-field textarea:focus {
+  outline: none;
+  border-color: var(--cobalt);
+  box-shadow: 0 0 0 1px var(--cobalt);
+}
+.speaker-field [aria-invalid="true"] { border-color: #B42318; box-shadow: 0 0 0 1px #B42318; }
+.speaker-error { font-size: 0.8125rem; color: #B42318; }
+
+.speaker-form-actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  padding-top: 8px;
+}
+.speaker-form-note { flex: 1 1 260px; font-size: 0.8125rem; color: var(--slate); max-width: 48ch; }
+.speaker-status {
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  font-size: 0.9375rem;
+  color: var(--ink);
+}
+
+@media (max-width: 1120px) {
+  .speaker-hero-grid,
+  .speaker-audience,
+  .speaker-request { grid-template-columns: 1fr; gap: 48px; }
+  .speaker-price { max-width: 520px; }
+}
+
+@media (max-width: 640px) {
+  .speaker-hero { padding-bottom: 64px; }
+  .speaker-hero-grid,
+  .speaker-audience,
+  .speaker-request { gap: 40px; }
+  .speaker-form-row,
+  .speaker-audience-list { grid-template-columns: 1fr; }
+  .speaker-price-list > div { grid-template-columns: 104px minmax(0, 1fr); }
+  .speaker-form-actions .btn { width: 100%; }
+  .speaker-field input,
+  .speaker-field select,
+  .speaker-field textarea { font-size: 16px; }
+}

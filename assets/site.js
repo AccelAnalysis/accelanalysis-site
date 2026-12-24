@@ -91,6 +91,7 @@
       { id: "industries", path: "industries/", key: "nav.industries", mega: true },
       { id: "platforms", path: "platforms/", key: "nav.platforms", mega: true },
       { id: "about", path: "about/", key: "nav.about", mega: false },
+      { id: "speaker", path: "speaker/", key: "nav.speaker", mega: false },
       { id: "contact", path: "contact/", key: "nav.contact", mega: false }
     ];
 
@@ -185,6 +186,7 @@
               '<li><a href="' + href("capabilities/") + '" data-internal="1" data-i18n="nav.capabilities">' + t("nav.capabilities") + "</a></li>" +
               '<li><a href="' + href("industries/") + '" data-internal="1" data-i18n="nav.industries">' + t("nav.industries") + "</a></li>" +
               '<li><a href="' + href("about/") + '" data-internal="1" data-i18n="nav.about">' + t("nav.about") + "</a></li>" +
+              '<li><a href="' + href("speaker/") + '" data-internal="1" data-i18n="nav.speaker">' + t("nav.speaker") + "</a></li>" +
               '<li><a href="' + href("contact/") + '" data-internal="1" data-i18n="nav.contact">' + t("nav.contact") + "</a></li>" +
               '<li><a href="' + href("terms/") + '" data-internal="1" data-i18n="footer.terms">' + t("footer.terms") + "</a></li>" +
               '<li><a href="' + href("privacy/") + '" data-internal="1" data-i18n="footer.privacy">' + t("footer.privacy") + "</a></li>" +
