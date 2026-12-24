@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-brand="analysis">
 <head>
 <meta charset="utf-8">
 <base href="/pmo/">
@@ -7,7 +7,7 @@
 <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
 <meta name="googlebot" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
-<meta name="theme-color" content="#F6F5F1">
+<meta name="theme-color" content="#FFFFFF">
 <title>Accel Analysis Portfolio</title>
 <link rel="icon" href="./assets/favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
@@ -21,10 +21,12 @@
 <!-- Public shell only. All portfolio data is loaded from Firestore after an authorized sign-in. -->
 
 <section id="gate" class="gate" aria-labelledby="gateTitle">
-  <div class="gate-card">
-    <img class="mark" src="./assets/accel-analysis-a.png" alt="Accel Analysis" width="44" height="44">
-    <p class="brand">Accel Analysis</p>
-    <h1 id="gateTitle">Portfolio</h1>
+  <div class="gate-inner">
+    <div class="gate-brand">
+      <img class="mark" src="./assets/accel-analysis-a.png" alt="Accel Analysis" width="36" height="36">
+      <span class="brand-name">Accel Analysis</span>
+    </div>
+    <h1 id="gateTitle" class="gate-title">Portfolio</h1>
     <p class="gate-sub" id="gateSub">Sign in to view the portfolio timeline.</p>
 
     <div id="gateLoading" class="gate-loading" role="status" aria-live="polite">
@@ -47,14 +49,14 @@
 
     <div id="gateDenied" hidden>
       <div class="notice notice-denied">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5" stroke="currentColor" stroke-width="1.8"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="1.8"/></svg>
-        <div><strong>This account doesn't have access</strong><span id="deniedEmail"></span></div>
+        <strong>This account doesn't have access</strong>
+        <span id="deniedEmail"></span>
       </div>
       <button type="button" class="btn btn-secondary" id="deniedSignOut">Sign out</button>
     </div>
 
     <div id="gateUnconfigured" hidden>
-      <div class="notice"><div><strong>Sign-in isn't available yet</strong></div></div>
+      <div class="notice"><strong>Sign-in isn't available yet</strong></div>
     </div>
 
     <p class="gate-msg" id="gateMsg" role="alert" aria-live="assertive"></p>
@@ -66,54 +68,87 @@
   <header class="topbar">
     <div class="topbar-in">
       <div class="brand-row">
-        <img class="mark" src="./assets/accel-analysis-a.png" alt="" width="30" height="30">
-        <span class="brand">Accel Analysis</span>
+        <img class="mark" src="./assets/accel-analysis-a.png" alt="" width="24" height="24">
+        <span class="brand-name">Accel Analysis</span>
       </div>
       <div class="topbar-actions">
         <span class="who" id="whoami"></span>
-        <button type="button" class="btn btn-small" id="signOutBtn">Sign out</button>
+        <button type="button" class="text-btn" id="signOutBtn">Sign out</button>
       </div>
     </div>
   </header>
 
   <main class="wrap">
     <div class="page-head">
-      <div>
-        <h1>Portfolio</h1>
-        <p class="sub" id="pageSub"></p>
-      </div>
-      <div class="asof" id="asof"></div>
+      <h1 class="page-title">Portfolio</h1>
+      <p class="page-summary" id="pageSummary"></p>
     </div>
 
-    <div class="stats" id="stats" aria-label="Portfolio summary"></div>
+    <nav class="tabs-wrap" aria-label="Projects">
+      <div class="tabs" id="switcher" role="tablist"></div>
+    </nav>
 
-    <div class="switcher" id="switcher" role="tablist" aria-label="Projects"></div>
+    <div class="controls-row">
+      <div class="seg" id="viewSeg" role="group" aria-label="View">
+        <button type="button" data-view="list" aria-pressed="true">List</button>
+        <button type="button" data-view="timeline" aria-pressed="false">Timeline</button>
+      </div>
 
-    <div class="toolbar">
-      <div class="seg view-seg" id="viewSeg" role="group" aria-label="View">
-        <button type="button" data-view="timeline" aria-pressed="true">Timeline</button>
-        <button type="button" data-view="list" aria-pressed="false">List</button>
+      <div class="controls-right">
+        <div class="seg seg-zoom" id="zoomSeg" role="group" aria-label="Timeline zoom" hidden>
+          <button type="button" data-z="day" aria-pressed="false">Day</button>
+          <button type="button" data-z="week" aria-pressed="true">Week</button>
+          <button type="button" data-z="month" aria-pressed="false">Month</button>
+        </div>
+
+        <button type="button" class="text-btn clear-btn" id="clearFiltersBtn" hidden>Clear</button>
+
+        <div class="filter-anchor">
+          <button type="button" class="filter-btn" id="filterBtn" aria-expanded="false" aria-controls="filterPanel">
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M2 4h12M4.5 8h7M6.5 12h3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+            <span id="filterBtnLabel">Filter</span>
+          </button>
+
+          <div class="filter-backdrop" id="filterBackdrop" hidden></div>
+          <div class="filter-panel" id="filterPanel" role="dialog" aria-modal="true" aria-labelledby="filterPanelTitle" hidden>
+            <div class="sheet-grip" aria-hidden="true"></div>
+            <div class="filter-panel-head">
+              <h2 id="filterPanelTitle">Filter</h2>
+              <div class="filter-panel-actions">
+                <button type="button" class="text-btn" id="filterResetBtn">Reset</button>
+                <button type="button" class="text-btn text-btn-accent" id="filterDoneBtn">Done</button>
+              </div>
+            </div>
+            <div class="filter-panel-body">
+              <label class="filter-field">
+                <span>Search</span>
+                <input type="search" id="fSearch" placeholder="Task, ID, phase, or owner" autocomplete="off">
+              </label>
+              <label class="filter-field">
+                <span>Status</span>
+                <select id="fStatus"></select>
+              </label>
+              <label class="filter-field">
+                <span>Owner</span>
+                <select id="fOwner"></select>
+              </label>
+              <label class="switch-row" for="critOnly">
+                <span>Critical path only</span>
+                <input type="checkbox" id="critOnly" class="ios-switch">
+              </label>
+            </div>
+          </div>
+        </div>
       </div>
-      <label class="sr-only" for="fStatus">Status</label>
-      <select id="fStatus" aria-label="Filter by status"></select>
-      <label class="sr-only" for="fOwner">Owner</label>
-      <select id="fOwner" aria-label="Filter by owner"></select>
-      <input type="search" id="fSearch" placeholder="Search tasks" aria-label="Search tasks">
-      <div class="seg zoom-seg" id="zoomSeg" role="group" aria-label="Timeline zoom">
-        <button type="button" data-z="day" aria-pressed="false">Day</button>
-        <button type="button" data-z="week" aria-pressed="true">Week</button>
-        <button type="button" data-z="month" aria-pressed="false">Month</button>
-      </div>
-      <label class="check"><input type="checkbox" id="critOnly"> Critical path only</label>
     </div>
 
-    <div class="legend" id="legend"></div>
+    <section id="listView" class="task-list" aria-label="Task list"></section>
 
-    <section id="timelineView" class="gantt" aria-label="Timeline">
+    <section id="timelineView" class="gantt" aria-label="Timeline" hidden>
       <div class="scroll" id="scroll"><div class="grid" id="grid"></div></div>
     </section>
-
-    <section id="listView" class="list" aria-label="Task list" hidden></section>
 
     <p class="empty" id="emptyMsg" hidden>No tasks match these filters.</p>
 
@@ -126,7 +161,7 @@
     <div class="sheet-head">
       <h2 id="sheetTitle"></h2>
       <button type="button" class="icon-btn" id="sheetClose" aria-label="Close details">
-        <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 3.5l9 9M12.5 3.5l-9 9" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/></svg>
       </button>
     </div>
     <div class="sheet-body" id="sheetBody"></div>
