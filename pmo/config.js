@@ -10,3 +10,14 @@ window.PMO_CONFIG = {
   "collection": "pmo_portfolio",
   "document": "current"
 };
+
+// Same-origin auth: when the portal is served from this Firebase project's own Hosting domains,
+// use the current host as authDomain so the Google sign-in handler (/__/auth/handler) and its
+// helper iframe are first-party. This keeps sign-in state intact on iOS Safari (ITP) and other
+// browsers that restrict cross-site storage. Other hosts (e.g. accelanalysis.com) keep the default.
+(function () {
+  var h = window.location.hostname;
+  if (h === "accelopportunityhub.web.app" || h === "accelopportunityhub.firebaseapp.com") {
+    window.PMO_CONFIG.firebase.authDomain = h;
+  }
+})();

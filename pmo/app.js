@@ -35,6 +35,13 @@ function gateMsg(text, ok) { $("gateMsg").textContent = text; $("gateMsg").class
 /* ---------------- Boot ---------------- */
 let fb = null; // { auth, db, mods }
 
+const REDIRECT_FLAG = "pmo_google_redirect_pending";
+const flagGet = () => { try { return sessionStorage.getItem(REDIRECT_FLAG); } catch { return null; } };
+const flagSet = (v) => { try { if (v) sessionStorage.setItem(REDIRECT_FLAG, v); else sessionStorage.removeItem(REDIRECT_FLAG); } catch { /* storage unavailable */ } };
+const sameOriginAuth = () => !!fb && fb.authDomain === location.hostname;
+const REDIRECT_LOST = "Google sign-in didn't complete on this device. Please try again, or sign in with your email and password below.";
+const POPUP_BLOCKED_MSG = "The Google sign-in window was blocked. Allow pop-ups for this site and try again, or sign in with your email and password below.";
+
 async function boot() {
   if (previewMode) {
     try {
@@ -59,19 +66,42 @@ async function boot() {
     const app = appMod.initializeApp(c);
     const auth = authMod.getAuth(app);
     const db = fsMod.getFirestore(app);
-    fb = { auth, db, authMod, fsMod };
-    await authMod.setPersistence(auth, authMod.browserLocalPersistence).catch(() => {});
+    fb = { auth, db, authMod, fsMod, authDomain: c.authDomain };
+    // Keep the session across reloads; fall back gracefully if local storage is unavailable (e.g. private mode).
+    try { await authMod.setPersistence(auth, authMod.browserLocalPersistence); }
+    catch (e) { try { await authMod.setPersistence(auth, authMod.browserSessionPersistence); } catch (e2) { /* in-memory default */ } }
     wireAuthButtons();
-    authMod.onAuthStateChanged(auth, onUser);
+
+    // Finish a pending Google redirect sign-in (if any) before deciding which gate to show.
+    let redirectNote = "";
+    const wasPending = !!flagGet();
+    try {
+      const result = await authMod.getRedirectResult(auth);
+      flagSet(null);
+      if (wasPending && !(result && result.user) && !auth.currentUser) redirectNote = REDIRECT_LOST;
+    } catch (e) {
+      flagSet(null);
+      console.error(e);
+      redirectNote = authError(e) || REDIRECT_LOST;
+    }
+    // Wait until the persisted session (if any) has been restored, so the login form never flashes or bounces.
+    if (typeof auth.authStateReady === "function") { try { await auth.authStateReady(); } catch (e) { /* ignore */ } }
+    let first = true;
+    authMod.onAuthStateChanged(auth, (user) => {
+      const note = first ? redirectNote : "";
+      first = false;
+      onUser(user, note);
+    });
   } catch (e) {
     console.error(e);
     showGate("form");
+    wireAuthButtons();
     gateMsg("Sign-in couldn't load. Check your connection and reload.");
   }
 }
 
-async function onUser(user) {
-  if (!user) { showGate("form"); return; }
+async function onUser(user, note) {
+  if (!user) { showGate("form"); if (note) gateMsg(note); return; }
   showGate("loading");
   try {
     const ref = fb.fsMod.doc(fb.db, CFG.collection || "pmo_portfolio", CFG.document || "current");
@@ -95,11 +125,14 @@ function authError(e) {
   if (["auth/invalid-credential", "auth/wrong-password", "auth/user-not-found", "auth/invalid-email"].includes(code)) return "Email or password is incorrect.";
   if (code === "auth/too-many-requests") return "Too many attempts. Try again later.";
   if (code === "auth/popup-closed-by-user" || code === "auth/cancelled-popup-request") return "";
-  if (code === "auth/popup-blocked") return "The sign-in window was blocked. Allow pop-ups and try again.";
+  if (code === "auth/popup-blocked") return POPUP_BLOCKED_MSG;
   if (code === "auth/network-request-failed") return "Network error. Check your connection.";
   if (code === "auth/operation-not-allowed") return "This sign-in method isn't enabled yet.";
   if (code === "auth/unauthorized-domain") return "Sign-in isn't authorized for this domain yet.";
-  return "Sign-in failed. Try again.";
+  if (code === "auth/web-storage-unsupported" || code === "auth/missing-initial-state") return REDIRECT_LOST;
+  if (code === "auth/user-disabled") return "This account has been disabled.";
+  if (code === "auth/account-exists-with-different-credential") return "An account already exists with this email using a different sign-in method.";
+  return "Sign-in failed" + (code ? " (" + code.replace(/^auth\//, "") + ")" : "") + ". Try again, or use your email and password below.";
 }
 
 const NOT_READY = "Sign-in isn't connected yet.";
@@ -114,28 +147,48 @@ function wireAuthButtons() {
     return;
   }
   const { auth, authMod } = fb;
+  const startRedirect = async (provider) => {
+    flagSet("1");
+    try { await authMod.signInWithRedirect(auth, provider); }
+    catch (e) { flagSet(null); gateMsg(authError(e)); }
+  };
   $("googleBtn").onclick = async () => {
     gateMsg("");
     const provider = new authMod.GoogleAuthProvider();
     provider.setCustomParameters({ prompt: "select_account" });
+    $("googleBtn").disabled = true;
     try {
-      if (mobile()) await authMod.signInWithRedirect(auth, provider);
-      else await authMod.signInWithPopup(auth, provider);
-    } catch (e) {
-      if (e && (e.code === "auth/popup-blocked" || e.code === "auth/operation-not-supported-in-this-environment")) {
-        try { await authMod.signInWithRedirect(auth, provider); return; } catch (e2) { gateMsg(authError(e2)); return; }
+      if (mobile() && sameOriginAuth()) {
+        // Same-origin handler: redirect is reliable on iOS Safari and avoids pop-up blocking.
+        await startRedirect(provider);
+        return;
       }
-      gateMsg(authError(e));
+      // Popup first (called directly from the tap, so mobile Safari allows it).
+      try {
+        await authMod.signInWithPopup(auth, provider);
+      } catch (e) {
+        const code = (e && e.code) || "";
+        if (code === "auth/popup-blocked" || code === "auth/operation-not-supported-in-this-environment") {
+          if (sameOriginAuth()) { await startRedirect(provider); return; }
+          // Cross-site redirect is what iOS Safari drops, so don't silently fall into it; show the reason instead.
+          gateMsg(POPUP_BLOCKED_MSG);
+          return;
+        }
+        if (code === "auth/popup-closed-by-user" || code === "auth/cancelled-popup-request") { gateMsg(""); return; }
+        console.error(e);
+        gateMsg(authError(e));
+      }
+    } finally {
+      $("googleBtn").disabled = false;
     }
   };
-  authMod.getRedirectResult(auth).catch((e) => gateMsg(authError(e)));
   $("emailForm").onsubmit = async (ev) => {
     ev.preventDefault();
     const email = $("email").value.trim(), pw = $("password").value;
     if (!email || !pw) { gateMsg("Enter your email and password."); return; }
     $("emailBtn").disabled = true; gateMsg("");
     try { await authMod.signInWithEmailAndPassword(auth, email, pw); $("password").value = ""; }
-    catch (e) { gateMsg(authError(e)); }
+    catch (e) { console.error(e); gateMsg(authError(e)); }
     finally { $("emailBtn").disabled = false; }
   };
   $("resetBtn").onclick = async () => {
