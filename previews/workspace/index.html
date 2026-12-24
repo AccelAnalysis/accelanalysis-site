@@ -17,7 +17,7 @@
 <body class="ws-has-hero">
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <header id="ws-header" class="ws-header ws-header-solid" role="banner" data-hero="light">
+  <header id="ws-header" class="ws-header is-transparent" role="banner" data-hero="dark">
     <div class="aa-container ws-header-inner">
       <a class="ws-brand" href="./" aria-label="Accel Workspace Home">
         <span class="ws-brand-mark-pad">
@@ -29,16 +29,12 @@
       <nav class="ws-nav" aria-label="Primary">
         <div class="ws-nav-item" data-mega="spaces"><a class="ws-nav-link" href="spaces/" aria-haspopup="true" aria-expanded="false" aria-controls="ws-mega-panel">Spaces</a></div>
         <div class="ws-nav-item" data-mega="memberships"><a class="ws-nav-link" href="memberships/" aria-haspopup="true" aria-expanded="false" aria-controls="ws-mega-panel">Memberships</a></div>
-        <div class="ws-nav-item" data-mega="meetings"><a class="ws-nav-link" href="meetings/" aria-haspopup="true" aria-expanded="false" aria-controls="ws-mega-panel">Meeting Rooms</a></div>
-        <div class="ws-nav-item"><a class="ws-nav-link" href="book/">Seat Picker</a></div>
-        <div class="ws-nav-item"><a class="ws-nav-link" href="bookstore/">Bookstore</a></div>
-        <div class="ws-nav-item"><a class="ws-nav-link" href="location/">Location</a></div>
+        <div class="ws-nav-item" data-mega="meetings"><a class="ws-nav-link" href="meetings/" aria-haspopup="true" aria-expanded="false" aria-controls="ws-mega-panel">Meetings</a></div>
+        <div class="ws-nav-item"><a class="ws-nav-link ws-nav-family" href="../../">Accel Analysis <span aria-hidden="true">&#8599;</span></a></div>
       </nav>
 
       <div class="ws-header-actions">
-        <a class="ws-portal-link" href="portal/">Member Portal</a>
-        <a class="ws-parent-link" href="../../">Accel Analysis &#8599;</a>
-        <a class="aa-btn aa-btn-solid-dark ws-header-cta" href="https://bookings.cloud.microsoft/book/HiCoworkingTour@NETORGFT15328873.onmicrosoft.com/?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer">Schedule a Tour</a>
+        <a class="aa-btn aa-btn-solid-dark ws-header-cta" href="book/">Pick Your Seat</a>
       </div>
 
       <button id="ws-menu-toggle" class="ws-menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="ws-mobile-menu">
@@ -59,55 +55,54 @@
     <div class="ws-mobile-links">
       <a href="./" aria-current="page">Home</a>
       <a href="spaces/">Spaces</a>
-      <a href="memberships/">Memberships</a>
-      <a href="meetings/">Meeting Rooms</a>
       <a href="book/">Seat Picker</a>
-      <a href="bookstore/">Bookstore</a>
       <a href="location/">Location</a>
+      <a href="memberships/">Memberships</a>
       <a href="portal/">Member Portal</a>
+      <a href="meetings/">Meetings</a>
+      <a href="bookstore/">Bookstore</a>
       <a href="../../">Accel Analysis &#8599;</a>
     </div>
     <div class="ws-mobile-actions">
-      <a class="aa-btn aa-btn-solid-dark" href="https://bookings.cloud.microsoft/book/HiCoworkingTour@NETORGFT15328873.onmicrosoft.com/?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer">Schedule a Tour</a>
-      <a class="aa-btn aa-btn-hairline-dark" href="book/">Book a Desk</a>
+      <a class="aa-btn aa-btn-solid-dark" href="book/">Pick Your Seat</a>
+      <a class="aa-btn aa-btn-hairline-dark" href="https://bookings.cloud.microsoft/book/HiCoworkingTour@NETORGFT15328873.onmicrosoft.com/?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer">Schedule a Tour</a>
     </div>
   </div>
 
   <main id="main-content">
-    <section id="top" class="ws-hero ws-hero-split" aria-label="Accel Workspace overview">
+    <section id="top" class="ws-hero ws-hero-full aa-on-dark" aria-label="Accel Workspace overview">
+      <div class="ws-hero-media">
+        <img src="./assets/hic-lounge-daylight.jpg" alt="The sunlit lounge at Accel Workspace in Carrollton, with a tufted leather sofa, coffee table, and windows with blinds" width="1800" height="1350" fetchpriority="high">
+      </div>
 
       <div class="aa-container ws-hero-stage">
         <div class="ws-hero-copy">
           <h1>Big ideas. Intimate space.</h1>
           <p class="ws-hero-sub">A micro-coworking workspace on Carrollton Blvd, just off Route 17, built for focus, flexibility, and real local use.</p>
           <div class="ws-hero-actions">
-            <a class="aa-btn aa-btn-solid-dark" href="./book/">Pick Your Seat <span aria-hidden="true">&rarr;</span></a>
-            <a class="aa-btn aa-btn-hairline-dark" href="https://bookings.cloud.microsoft/book/HiCoworkingTour@NETORGFT15328873.onmicrosoft.com/?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer">Schedule a Tour</a>
-          </div>
-        </div>
-        <figure class="ws-hero-photo">
-          <img src="./assets/hic-office.jpg" alt="A member working at the desk in the private office at Accel Workspace in Carrollton" width="1376" height="768">
-        </figure>
-
-      </div>
-
-      <div class="ws-hero-strip">
-        <div class="aa-container ws-hero-strip-grid">
-          <div class="ws-hero-metric">
-            <span class="ws-hero-metric-val">From $29</span>
-            <span class="ws-hero-metric-lbl">Half-day desks on the floor plan</span>
-          </div>
-          <div class="ws-hero-metric">
-            <span class="ws-hero-metric-val">From $69/mo</span>
-            <span class="ws-hero-metric-lbl">Monthly memberships, cancel anytime</span>
-          </div>
-          <div class="ws-hero-metric">
-            <span class="ws-hero-metric-val">Mon&ndash;Fri &middot; 8 AM&ndash;5 PM</span>
-            <span class="ws-hero-metric-lbl">15373 Carrollton Blvd, Carrollton, VA</span>
+            <a class="aa-btn aa-btn-solid-light" href="./book/">Pick Your Seat <span aria-hidden="true">&rarr;</span></a>
+            <a class="aa-btn ws-btn-glass" href="https://bookings.cloud.microsoft/book/HiCoworkingTour@NETORGFT15328873.onmicrosoft.com/?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer">Schedule a Tour</a>
           </div>
         </div>
       </div>
     </section>
+
+    <div class="ws-hero-strip ws-strip-ivory" aria-label="Workspace at a glance">
+      <div class="aa-container ws-hero-strip-grid">
+        <div class="ws-hero-metric">
+          <span class="ws-hero-metric-val">Day desks &amp; private rooms</span>
+          <span class="ws-hero-metric-lbl">Seven seats and rooms on one floor plan</span>
+        </div>
+        <div class="ws-hero-metric">
+          <span class="ws-hero-metric-val">Flexible memberships</span>
+          <span class="ws-hero-metric-lbl">Monthly plans that renew monthly, cancel anytime</span>
+        </div>
+        <div class="ws-hero-metric">
+          <span class="ws-hero-metric-val">Mon&ndash;Fri &middot; 8 AM&ndash;5 PM</span>
+          <span class="ws-hero-metric-lbl">15373 Carrollton Blvd, Carrollton, VA</span>
+        </div>
+      </div>
+    </div>
 
     <section class="ws-band ws-band-white" aria-labelledby="doors-heading">
       <div class="aa-container">
@@ -115,144 +110,52 @@
           <div>
             <h2 id="doors-heading" class="ws-section-title">Work the way your week requires.</h2>
           </div>
-          <p class="ws-section-lead">Choose a desk for a morning or full day, a flexible monthly membership, or private meeting space for clients and teams.</p>
+          <p class="ws-section-lead">It&rsquo;s intentionally intimate. Instead of hundreds of desks and constant noise, Accel Workspace offers a calm, efficient space built around how people actually work today.</p>
         </div>
 
-        <div class="ws-door-list">
-          <a class="ws-door" href="./spaces/">
-            <div>
-              <h3>Spaces</h3>
-              <p>Basic, window sit-stand, and equipped desks, plus the lounge, private office, and conference room.</p>
-            </div>
-            <span class="ws-door-meta">Half days from $29</span>
-            <span class="ws-door-arrow" aria-hidden="true">&rarr;</span>
+        <div class="ws-card-grid">
+          <a class="ws-card" href="./spaces/">
+            <span class="ws-card-media"><img src="./assets/hic-office.jpg" alt="A member working at the desk in the private office" width="1376" height="768" loading="lazy"></span>
+            <span class="ws-card-body">
+              <h3>Desks &amp; Private Office</h3>
+              <p>Window desks, equipped seats, and a private office for focused days.</p>
+              <span class="aa-link ws-card-link">Explore the spaces <span class="arrow" aria-hidden="true">&rarr;</span></span>
+            </span>
           </a>
-          <a class="ws-door" href="./memberships/">
-            <div>
-              <h3>Memberships</h3>
-              <p>Connect, Member, and Plus, each with desk hours included every month. Renews monthly, cancel anytime.</p>
-            </div>
-            <span class="ws-door-meta">From $69/mo</span>
-            <span class="ws-door-arrow" aria-hidden="true">&rarr;</span>
+          <a class="ws-card" href="./meetings/">
+            <span class="ws-card-media"><img src="./assets/hic-conference-room.jpg" alt="The conference room with its table, mugs, and wall display" width="1600" height="1200" loading="lazy"></span>
+            <span class="ws-card-body">
+              <h3>Conference Room</h3>
+              <p>Host clients and team sessions without crossing the James River Bridge.</p>
+              <span class="aa-link ws-card-link">View meeting rooms <span class="arrow" aria-hidden="true">&rarr;</span></span>
+            </span>
           </a>
-          <a class="ws-door" href="./meetings/">
-            <div>
-              <h3>Meeting Rooms</h3>
-              <p>The Conference Room for group meetings, or the Private Meeting Office by the hour.</p>
-            </div>
-            <span class="ws-door-meta">Private office from $49/hr</span>
-            <span class="ws-door-arrow" aria-hidden="true">&rarr;</span>
-          </a>
-          <a class="ws-door" href="./book/">
-            <div>
-              <h3>Seat Picker</h3>
-              <p>Explore the building floor plan, compare each seat, and go straight to booking.</p>
-            </div>
-            <span class="ws-door-meta">D1&ndash;D7 on the floor plan</span>
-            <span class="ws-door-arrow" aria-hidden="true">&rarr;</span>
-          </a>
-          <a class="ws-door" href="./bookstore/">
-            <div>
-              <h3>Bookstore</h3>
-              <p>The Power NOW series by Jonathan Holman, available on Amazon and at the front desk.</p>
-            </div>
-            <span class="ws-door-meta">Start Quicker &middot; $12.99</span>
-            <span class="ws-door-arrow" aria-hidden="true">&rarr;</span>
-          </a>
-          <a class="ws-door" href="./portal/">
-            <div>
-              <h3>Member Portal</h3>
-              <p>Members can see their plan, upcoming reservations, remaining hours, and door access in one place.</p>
-            </div>
-            <span class="ws-door-meta">For members</span>
-            <span class="ws-door-arrow" aria-hidden="true">&rarr;</span>
-          </a>
-          <a class="ws-door" href="./location/">
-            <div>
-              <h3>Location &amp; Visit</h3>
-              <p>Quiet mornings off Route 17. Come walk the space in person and pick the setup that fits how you work.</p>
-            </div>
-            <span class="ws-door-meta">Carrollton, VA</span>
-            <span class="ws-door-arrow" aria-hidden="true">&rarr;</span>
+          <a class="ws-card" href="./memberships/">
+            <span class="ws-card-media"><img src="./assets/hic-desk-window.jpg" alt="A member working at a window desk at Accel Workspace" loading="lazy"></span>
+            <span class="ws-card-body">
+              <h3>Flexible Memberships</h3>
+              <p>Monthly plans with desk hours included, for the weeks you work here most.</p>
+              <span class="aa-link ws-card-link">Compare memberships <span class="arrow" aria-hidden="true">&rarr;</span></span>
+            </span>
           </a>
         </div>
       </div>
     </section>
 
-    <section class="ws-band ws-band-stone" aria-labelledby="philosophy-heading">
+    <section class="ws-band ws-band-sage" aria-labelledby="lounge-heading">
       <div class="aa-container">
         <div class="ws-spread">
-          <div class="ws-spread-media">
-            <img src="./assets/hic-standing-desk.jpg" alt="A member working at a sit-stand desk by the window" loading="lazy">
+          <div class="ws-spread-media ws-spread-media-lounge">
+            <img src="./assets/hic-lounge-daylight.jpg" alt="The sunlit lounge at Accel Workspace, with a tufted leather sofa and coffee table by the windows" width="1800" height="1350" loading="lazy">
           </div>
           <div>
-            <h2 id="philosophy-heading" class="ws-spread-quote">&ldquo;Big ideas don&rsquo;t require big buildings.&rdquo;</h2>
-            <p class="ws-spread-body">It&rsquo;s intentionally intimate. Instead of hundreds of desks and constant noise, Accel Workspace offers a calm, efficient workspace built around how people actually work today.</p>
-            <ul class="ws-principles">
-              <li>Fewer desks, less distraction</li>
-              <li>Short-term and flexible use</li>
-              <li>Professional environment, no overhead</li>
-              <li>Designed for productivity, not spectacle</li>
-            </ul>
-            <a class="aa-link ws-spread-link" href="./spaces/">Explore the spaces <span class="arrow" aria-hidden="true">&rarr;</span></a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="ws-band ws-band-white" aria-labelledby="plan-heading">
-      <div class="aa-container">
-        <div class="ws-spread is-reversed">
-          <div>
-            <h2 id="plan-heading" class="ws-spread-quote">Pick your seat on the building floor plan.</h2>
-            <p class="ws-spread-body">Seven bookable seats and rooms, from the conference table ends to the window pod and the private office. Select any seat to see what it includes and what it costs.</p>
-            <div class="ws-detail-cta">
-              <a class="aa-btn aa-btn-solid-dark" href="./book/">Open the Seat Picker <span aria-hidden="true">&rarr;</span></a>
+            <h2 id="lounge-heading" class="ws-spread-quote">&ldquo;Big ideas don&rsquo;t require big buildings.&rdquo;</h2>
+            <p class="ws-spread-body">Settle into the lounge between calls, take a window desk for the morning, or book a room for clients. Come see the space in person and find the setup that fits how you work.</p>
+            <div class="ws-detail-cta ws-atmosphere-cta">
+              <a class="aa-btn aa-btn-solid-dark" href="./book/">Pick Your Seat <span aria-hidden="true">&rarr;</span></a>
+              <a class="aa-btn aa-btn-hairline-dark" href="https://bookings.cloud.microsoft/book/HiCoworkingTour@NETORGFT15328873.onmicrosoft.com/?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer">Schedule a Tour</a>
             </div>
           </div>
-          <a class="ws-plan-preview" href="./book/" aria-label="Open the Accel Workspace seat picker">
-            <img src="./assets/floor-plan.svg" alt="Architectural floor plan of Accel Workspace showing seats D1 through D7 and the conference table" loading="lazy">
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <section class="ws-band ws-band-sage" aria-labelledby="meetings-heading">
-      <div class="aa-container">
-        <div class="ws-spread is-reversed">
-          <div>
-            <h2 id="meetings-heading" class="ws-spread-quote">Host clients without crossing the James River Bridge.</h2>
-            <p class="ws-spread-body">Reserve the Conference Room for full-group sessions or book the Private Meeting Office by the hour. Members receive 10% off meeting space, and Plus members save 15%.</p>
-            <div class="ws-dark-stats">
-              <div>
-                <span class="ws-dark-stat-val">$249</span>
-                <span class="ws-dark-stat-lbl">Conference Room weekday block ($299 evenings &amp; weekends)</span>
-              </div>
-              <div>
-                <span class="ws-dark-stat-val">$49/hr</span>
-                <span class="ws-dark-stat-lbl">Private Meeting Office booked by the hour</span>
-              </div>
-            </div>
-            <div class="ws-detail-cta">
-              <a class="aa-btn aa-btn-solid-light" href="./meetings/">View Meeting Rooms <span aria-hidden="true">&rarr;</span></a>
-            </div>
-          </div>
-          <div class="ws-spread-media">
-            <img src="./assets/hic-office.jpg" alt="The private office desk at Accel Workspace" loading="lazy">
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="ws-band ws-band-sage ws-closing" aria-labelledby="closing-heading">
-      <div class="aa-container ws-closing-inner">
-        <div>
-          <h2 id="closing-heading">How can we help you?</h2>
-          <p>Schedule a tour, reserve a desk on the floor plan, or ask about a membership.</p>
-        </div>
-        <div class="ws-closing-actions">
-          <a class="aa-btn aa-btn-solid-light" href="https://bookings.cloud.microsoft/book/HiCoworkingTour@NETORGFT15328873.onmicrosoft.com/?ismsaljsauthenabled" target="_blank" rel="noopener noreferrer">Schedule a Tour <span aria-hidden="true">&rarr;</span></a>
-          <a class="aa-btn aa-btn-hairline-light" href="tel:+17572360651">Call 757-236-0651</a>
         </div>
       </div>
     </section>

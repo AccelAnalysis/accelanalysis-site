@@ -17,20 +17,17 @@
       desc: "Day desks, the lounge, and private rooms on one calm floor plan in Carrollton.",
       cta: "Explore the spaces", href: "spaces/",
       items: [
-        ["Day desks", "Basic, window sit-stand, and equipped seats. Half days from $29.", "spaces/#desks-heading"],
-        ["Lounge", "An open lounge seating area within the workspace.", "spaces/#rooms-heading"],
-        ["Private office", "D7, the whole room by the hour from $49.", "meetings/"],
-        ["Conference room", "The conference table for group meetings, in 4-hour blocks.", "meetings/"]
+        ["Spaces overview", "Day desks, the lounge, the private office, and the conference room.", "spaces/"],
+        ["Interactive seat picker", "Choose a seat or room on the building floor plan and reserve it.", "book/"],
+        ["Carrollton location", "Hours, directions, and tours at 15373 Carrollton Blvd.", "location/"]
       ]
     },
     memberships: {
       title: "Memberships that flex with your month.",
-      desc: "Three plans with desk hours included every month. Renews monthly, cancel anytime.",
+      desc: "Monthly plans with desk hours included every month. Renews monthly, cancel anytime.",
       cta: "Compare memberships", href: "memberships/",
       items: [
-        ["Connect", "$69 a month with 10 included hours and 10% off regular rates.", "memberships/"],
-        ["Member", "$159 a month with 20 included hours and 20% off regular rates.", "memberships/"],
-        ["Plus", "$289 a month with 30 included hours and 30% off regular rates.", "memberships/"],
+        ["Plans & pricing", "Compare Connect, Member, and Plus and what each includes.", "memberships/"],
         ["Member portal", "Your membership, reservations, and door access in one place.", "portal/"]
       ]
     },
@@ -39,10 +36,8 @@
       desc: "Host clients in Carrollton without crossing the James River Bridge.",
       cta: "View meeting rooms", href: "meetings/",
       items: [
-        ["Conference room", "$249 weekday block, $299 evenings and weekends.", "meetings/"],
-        ["Private meeting office", "D7 by the hour, $49 for 1 hour, with a closing door.", "meetings/"],
-        ["Book on the floor plan", "Choose a room on the building floor plan and reserve it.", "book/?seat=mode-conference"],
-        ["Plan a meeting", "Tell us about your group and we will help you choose a room.", "meetings/#meeting-inquiry"]
+        ["Conference room & events", "The conference table for group meetings, in 4-hour blocks.", "meetings/"],
+        ["Power NOW bookstore", "The Power NOW series by Jonathan Holman, at the front desk and on Amazon.", "bookstore/"]
       ]
     }
   };
